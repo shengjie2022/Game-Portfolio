@@ -31,7 +31,7 @@
         <span class="tag tag-genre">系统设计</span>
         <span class="tag tag-genre">进化机制</span>
         <span class="tag tag-tech">Electron自研引擎</span>
-        <span class="tag tag-biz">买断制+DLC</span>
+        <span class="tag tag-biz">买断与 DLC：规划</span>
       </div>
       <h1 class="game-page-title">蟹化进化2 · 系统设计文档</h1>
       <p class="game-page-subtitle">
@@ -77,28 +77,28 @@
 
       <h2 style="font-size:24px;font-weight:700;color:#e8e8f0;margin:0 0 32px;">核心系统是怎么设计的</h2>
 
-      <h3 style="color:#ff8a8a;font-size:15px;font-weight:600;margin:0 0 12px;">1. 进化树：42个节点，4条主轴</h3>
+      <h3 style="color:#ff8a8a;font-size:15px;font-weight:600;margin:0 0 12px;">1. 当前配置：34 个节点，4 条分支</h3>
       <p style="color:#9898b8;font-size:14px;line-height:1.8;margin:0 0 16px;">
-        进化树分4个生物群系，每个群系10-11个节点。节点之间有前置依赖关系，不是随便点——要"解锁路径"才能到达某些强力节点。
+        当前代码配置了 34 个节点，其中 5 个为隐藏节点。节点按节肢、软体、脊椎和特殊进化分支组织；四种生物群系是环境配置，不是进化树的四条分支。部分强力节点需要前置节点。
       </p>
       <p style="color:#9898b8;font-size:14px;line-height:1.8;margin:0 0 24px;">
-        更重要的是：节点分两条终极路线——「完全蟹化」和「反蟹化」。玩家到游戏后期必须二选一，这个选择会彻底改变角色的视觉形态和核心能力。一旦选定，部分已点亮节点会被覆盖——所以这不是一个"全都要"的游戏。
+        蟹化值由选取的节点积累，当前配置在 5、10、15 设有阈值。不同分支影响攻击、防御、移动和形态。更强的终局互斥与覆盖规则属于后续设计方向，不能当作现有原型功能。
       </p>
 
       <div style="background:#0c0c1a;border-radius:10px;padding:20px;margin:0 0 32px;">
         <p style="color:#ff8a8a;font-size:13px;font-weight:600;margin:0 0 12px;">蟹化值说明（关键设计）</p>
         <table style="width:100%;border-collapse:collapse;font-size:13px;">
           <tr style="border-bottom:1px solid #2a2a4a;">
-            <td style="color:#9898b8;padding:8px;">蟹化值 0–7</td>
-            <td style="color:#4ecdc4;padding:8px;">反蟹化路线，可保留人形技能 + 操控元素</td>
+            <td style="color:#9898b8;padding:8px;">蟹化值 0</td>
+            <td style="color:#4ecdc4;padding:8px;">保持零蟹化时可获得纯净路线的属性加成</td>
           </tr>
           <tr style="border-bottom:1px solid #2a2a4a;">
-            <td style="color:#9898b8;padding:8px;">蟹化值 8–14</td>
-            <td style="color:#ffe66d;padding:8px;">混合路线，保留部分人形能力 + 蟹化强化</td>
+            <td style="color:#9898b8;padding:8px;">蟹化值 5 / 10</td>
+            <td style="color:#ffe66d;padding:8px;">依次进入初阶、完全蟹化阈值，获得对应属性加成</td>
           </tr>
           <tr>
             <td style="color:#9898b8;padding:8px;">蟹化值 15</td>
-            <td style="color:#ff8a8a;padding:8px;">完全蟹化，终极形态，攻击力极高但失去所有人形技能</td>
+            <td style="color:#ff8a8a;padding:8px;">达到超蟹化阈值，获得属性加成和隐藏结局线索</td>
           </tr>
         </table>
       </div>
@@ -136,7 +136,7 @@
       <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:24px;">
         <div style="background:#17172a;border-radius:10px;padding:16px;border:1px solid #2a2a4a;">
           <p style="color:#ff8a8a;font-size:13px;font-weight:600;margin:0 0 6px;">进化树系统</p>
-          <p style="color:#9898b8;font-size:12px;line-height:1.6;margin:0;">管理42个节点的解锁状态、计算蟹化值、决定玩家的基础属性和技能</p>
+          <p style="color:#9898b8;font-size:12px;line-height:1.6;margin:0;">管理当前 34 个节点的解锁状态、蟹化值、属性和技能</p>
         </div>
         <div style="background:#17172a;border-radius:10px;padding:16px;border:1px solid #2a2a4a;">
           <p style="color:#ffe66d;font-size:13px;font-weight:600;margin:0 0 6px;">AI状态机</p>
@@ -163,12 +163,12 @@
   <section style="padding:40px 0;">
     <div class="container" style="max-width:760px;margin:0 auto;">
 
-      <h2 style="font-size:24px;font-weight:700;color:#e8e8f0;margin:0 0 24px;">商业化方案（顺便说说）</h2>
+      <h2 style="font-size:24px;font-weight:700;color:#e8e8f0;margin:0 0 24px;">商业化构想（尚未验证）</h2>
       <p style="color:#9898b8;font-size:14px;line-height:1.8;margin:0 0 24px;">
-        买断制游戏最大的问题是：玩家买完就不回来了。所以我设计了一个"Gene Bank"机制——玩家每次通关可以在Gene Bank里永久保存一个基因片段。后续DLC新增的进化节点，部分只能通过Gene Bank解锁，而Gene Bank容量有限（需要付费扩充）。
+        Gene Bank 的局外解锁已纳入原型设计。买断定价、新群系 DLC 以及付费扩充容量只是规划，尚无购买意愿或留存数据支持。
       </p>
       <p style="color:#9898b8;font-size:14px;line-height:1.8;margin:0;">
-        这个机制的逻辑是：让每次通关都有积累感，DLC不是"买新内容"，而是"解锁之前积累的可能性"。玩家会觉得自己的游戏时间被保留了下来，而不是每次买新游戏都从零开始。
+        需要优先验证的是：失败后保留基因是否让玩家愿意再开一局，以及局外解锁会不会削弱单局取舍。通过试玩观察这两个问题后，再决定 DLC 与定价。
       </p>
 
     </div>
@@ -219,7 +219,7 @@
       <div class="footer-inner">
         <div class="footer-left">
           <div class="footer-logo">盛洁</div>
-          <p>深圳技术大学 · 计算机科学 · 2025 届</p>
+          <p>深圳技术大学 · 计算机科学 · 2025 年本科毕业</p>
         </div>
         <div class="footer-links">
           <a href="mailto:sj200403272021@163.com">sj200403272021@163.com</a>

@@ -4,27 +4,30 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>盛洁 · 游戏作品集</title>
-  <link rel="stylesheet" href="styles/main.css">
+  <link rel="stylesheet" href="styles/main.css?v=20261116">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;700&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
-  <meta name="description" content="盛洁的游戏作品集 · 5款游戏策划 · 3款可游玩游戏 · 深圳技术大学计算机科学">
+  <meta name="description" content="盛洁的游戏策划作品集 · 3 款可游玩 Demo · 1 份完整 GDD · 深圳技术大学计算机科学">
 
   <!-- Open Graph -->
   <meta property="og:title" content="盛洁 · 游戏作品集">
-  <meta property="og:description" content="盛洁的游戏作品集 · 3款可游玩 · 5款策划 · 原神活跃1583天 · 深圳技术大学 · 2025届">
+  <meta property="og:description" content="盛洁的游戏策划作品集 · 3 款可游玩 Demo · 系统设计与游戏分析 · 2025 年本科毕业">
   <meta property="og:type" content="website">
 </head>
-<body>
+<body class="has-mobile-nav">
 
   <!-- ====== 导航栏 ====== -->
   <header class="site-header">
     <div class="header-inner">
-      <a href="/" class="logo">
+      <a href="index.html" class="logo">
         <span class="logo-name">盛洁</span>
         <span class="logo-role">游戏作品集</span>
       </a>
-      <nav class="header-nav">
-<a href="#games" class="nav-link">可游玩</a>
+      <button class="mobile-nav-toggle" type="button" aria-label="打开导航菜单" aria-expanded="false" aria-controls="portfolio-nav">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="header-nav" id="portfolio-nav" aria-label="主导航">
+        <a href="#games" class="nav-link">可游玩</a>
         <a href="#docs" class="nav-link">策划文档</a>
         <a href="#reflection" class="nav-link">思考</a>
         <a href="#collection" class="nav-link">游戏时光</a>
@@ -42,15 +45,15 @@
     <div class="hero-content">
       <div class="hero-badge">
         <span class="badge-dot"></span>
-        <span>2025 届 · 游戏策划</span>
+        <span>2025 年本科毕业 · 游戏策划</span>
       </div>
       <h1 class="hero-title">
         用代码写游戏<br>
         <span class="hero-accent">用设计讲故事</span>
       </h1>
       <p class="hero-desc">
-        独立策划并参与开发 5 款游戏，从系统设计到商业化落地，<br>
-        覆盖叙事解谜、Roguelike、经营模拟、休闲合成多赛道。
+        独立策划并开发 3 款可游玩 Demo，完成 1 份完整 GDD，<br>
+        覆盖叙事策略、Roguelike、经营模拟、休闲合成多赛道。
       </p>
       <div class="hero-stats">
         <div class="stat-item">
@@ -59,8 +62,8 @@
         </div>
         <div class="stat-divider"></div>
         <div class="stat-item">
-          <span class="stat-num">4437</span>
-          <span class="stat-label">天游戏时长</span>
+          <span class="stat-num">1813</span>
+          <span class="stat-label">天最长持续体验</span>
         </div>
         <div class="stat-divider"></div>
         <div class="stat-item">
@@ -85,7 +88,7 @@
     </div>
     <div class="hero-decoration">
       <div class="deco-crab">🦀</div>
-      <div class="deco-hourglass">⏳</div>
+      <div class="deco-hourglass">🚆</div>
       <div class="deco-truck">🚛</div>
     </div>
   </section>
@@ -95,7 +98,7 @@
     <div class="container" style="text-align:center;max-width:680px;margin:0 auto;">
       <p style="font-size:20px;color:var(--text-secondary);line-height:1.8;font-weight:300;margin:0;">
         玩了很多游戏之后，忍不住想自己动手做。<br>
-        从玩法设计到数值平衡，从界面交互到商业变现——<br>
+        从玩法设计到数值平衡，从界面交互到商业化方案——<br>
         <span style="color:var(--text-primary);font-weight:500;">每款游戏都是自己从零搭起来的。</span>
       </p>
     </div>
@@ -106,74 +109,59 @@
     <div class="container">
       <div class="section-label">游戏作品</div>
       <h2 class="section-title">可游玩 · 可体验</h2>
-      <p class="section-desc">点击就能玩，不用下载，策划文档随便看</p>
+      <p class="section-desc">《零点末班车》提供 Windows 下载试玩，另外两款作品可在浏览器游玩。</p>
 
       <div class="games-list">
 
-        <!-- 时间当铺 -->
+        <!-- 零点末班车 -->
         <div class="game-card game-card-featured">
           <div class="game-card-visual">
-            <div class="game-preview" id="preview-timepawn">
+            <a class="game-preview" id="preview-lasttrain" href="games/last-train.html" aria-label="查看零点末班车项目" style="background: linear-gradient(0deg, rgba(12, 24, 24, .7), rgba(12, 24, 24, .18)), url('assets/last-train/cover.webp') center 56% / cover #192b28;">
               <div class="preview-content">
-                <div class="preview-label">⏳ 时间当铺</div>
-                <div class="preview-hint">点击开始游戏</div>
+                <div class="preview-label" style="color:#f2dbad;">零点末班车</div>
+                <div class="preview-hint" style="color:#fff;">查看项目</div>
               </div>
-              <div class="preview-particles">
-                <span></span><span></span><span></span>
-                <span></span><span></span><span></span>
-              </div>
-            </div>
+            </a>
             <div class="game-tags">
-              <span class="tag tag-genre">叙事解谜</span>
-              <span class="tag tag-genre">像素风</span>
-              <span class="tag tag-tech">HTML5 Canvas</span>
+              <span class="tag tag-genre">叙事策略</span>
+              <span class="tag tag-genre">铁路调度</span>
+              <span class="tag tag-tech">Unity</span>
             </div>
           </div>
           <div class="game-card-body">
             <div class="game-card-header">
-              <h3 class="game-title">时间当铺</h3>
-              <span class="game-year">2024</span>
+              <h3 class="game-title">零点末班车</h3>
+              <span class="game-year">2026</span>
             </div>
-            <p class="game-subtitle">Time Pawnshop · 像素风叙事解谜</p>
+            <p class="game-subtitle">五夜铁路救援 · Windows 试玩 0.6.0</p>
             <p class="game-desc">
-              像素风叙事解谜游戏。经营一家收购"时间"的当铺，进入客人的记忆，在关键节点做出选择——每个选择产生「时间涟漪」，跨越时空蝴蝶效应影响其他客人的命运。
+              停战后，每夜只有一班车过河。你负责安排路线、抢修和上车名额。第二夜送到东岸的人，会改变第三夜的铁路或来函。
             </p>
             <div class="game-highlights">
               <div class="highlight">
-                <span class="highlight-icon">🌊</span>
+                <span class="highlight-icon" aria-hidden="true">🚆</span>
                 <div>
-                  <div class="highlight-title">数据驱动叙事</div>
-                  <div class="highlight-desc">全部对话/选择/蝴蝶效应定义为 JSON 配置，策划可独立扩展内容，程序零改动</div>
+                  <div class="highlight-title">发车前看清谁能上车</div>
+                  <div class="highlight-desc">路线、到站时间和余座实时结算。给后面一站多留一席，意味着有人得多等一夜。</div>
                 </div>
               </div>
               <div class="highlight">
-                <span class="highlight-icon">🔄</span>
+                <span class="highlight-icon" aria-hidden="true">✉️</span>
                 <div>
-                  <div class="highlight-title">跨周目 MetaSave</div>
-                  <div class="highlight-desc">双层存档架构，跨周目解锁隐藏内容，支持 8 种结局 + 真结局</div>
-                </div>
-              </div>
-              <div class="highlight">
-                <span class="highlight-icon">🎭</span>
-                <div>
-                  <div class="highlight-title">蝴蝶效应因果网</div>
-                  <div class="highlight-desc">7+1 位角色 × 15 条涟漪，命运跨越 1962–???? 年多条时间线</div>
+                  <div class="highlight-title">救援结果改变翌夜</div>
+                  <div class="highlight-desc">送齐水厂工人可开启货运线。接齐避难所一家，苏雅会来托付一封需要准时送到的信。</div>
                 </div>
               </div>
             </div>
             <div class="game-card-footer">
-              <a href="games/time-pawnshop.html" class="btn btn-primary">
-                <span>游玩 & 策划文档</span>
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <a href="games/last-train.html#case-study" class="btn btn-primary">
+                <span>第二夜策划复盘</span>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
                   <path d="M5 12h14M12 5l7 7-7 7"/>
                 </svg>
               </a>
-              <a href="https://github.com/shengjie2022/time-pawnshop" target="_blank" class="btn btn-outline">
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
-                  <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.62.87 1.08 1.845 2.835 1.31 3.53 1.005.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/>
-                </svg>
-                源码
-              </a>
+              <a href="assets/last-train/last-train-windows-0.6.0.zip" class="btn btn-outline" download>下载 Windows 试玩</a>
+              <a href="games/last-train-design.html" class="btn btn-outline">阅读策划案</a>
             </div>
           </div>
         </div>
@@ -195,7 +183,7 @@
               <span class="tag tag-genre">进化生存</span>
               <span class="tag tag-genre">Roguelite</span>
               <span class="tag tag-tech">Electron</span>
-              <span class="tag tag-biz">买断制</span>
+              <span class="tag tag-biz">买断制构想</span>
             </div>
           </div>
           <div class="game-card-body">
@@ -205,14 +193,14 @@
             </div>
             <p class="game-subtitle">Everything is Crab · 进化生存 Roguelite</p>
             <p class="game-desc">
-              买断制 Roguelite 进化游戏。吞噬万物，自由进化，拥抱或反抗你的「蟹化宿命」。自研无商用框架 Electron 引擎，程序化动画系统。
+              可玩的 Roguelite 进化原型。吞噬生物、选择进化分支，拥抱或反抗「蟹化宿命」。基于 JavaScript + Canvas 2D 实现，商业化仍是策划构想。
             </p>
             <div class="game-highlights">
               <div class="highlight">
                 <span class="highlight-icon">🧬</span>
                 <div>
-                  <div class="highlight-title">42 节点进化树</div>
-                  <div class="highlight-desc">4 大生物群系 × 52 种 AI 状态机 × 39 种生态关系网络</div>
+                  <div class="highlight-title">34 节点进化树</div>
+                  <div class="highlight-desc">4 大生物群系 × 40 种生物配置 × 40 条生态关系</div>
                 </div>
               </div>
               <div class="highlight">
@@ -225,8 +213,8 @@
               <div class="highlight">
                 <span class="highlight-icon">💰</span>
                 <div>
-                  <div class="highlight-title">买断 + DLC 商业化</div>
-                  <div class="highlight-desc">Gene Bank 永久留存机制，18–24 个月版本更新路线</div>
+                  <div class="highlight-title">局外成长与商业化构想</div>
+                  <div class="highlight-desc">Gene Bank 用于跨局解锁；买断与 DLC 路线尚未验证</div>
                 </div>
               </div>
             </div>
@@ -335,7 +323,7 @@
           <h3 class="doc-card-title">肥鹅健身房</h3>
           <p class="doc-card-subtitle">Fat Goose Gym · 微信小游戏 · 2026.07</p>
           <p class="doc-card-desc">
-            帮胖鹅减肥！合成+关卡双循环休闲游戏。健身题材赛道几乎空白，IP 化运营建立差异化优势。4 条合成链 × 200 关卡 × 广告+内购双变现。
+            合成与关卡相互供给资源的休闲游戏方案。当前为策划案：4 条合成链与 200 关是内容规划，题材识别度和商业化效果尚待原型验证。
           </p>
           <div class="doc-card-meta">
             <div class="doc-card-meta-item">
@@ -379,7 +367,7 @@
           <h3 class="doc-card-title">竞品分析报告</h3>
           <p class="doc-card-subtitle">肥鹅健身房 · 市场竞品深度分析 · 2026.07</p>
           <p class="doc-card-desc">
-            覆盖 5 款直接竞品 + 4 款间接竞品，附功能对比矩阵、SWOT 分析与三阶段竞争策略建议。核心结论：健身题材赛道空白，IP 化是唯一弯道超车路径。
+            对照合成、消除及跨界案例，梳理玩法和定位假设。原稿中缺少出处的市场数字已撤下，题材与角色效果仍需测试。
           </p>
           <div class="doc-card-meta">
             <div class="doc-card-meta-item">
@@ -423,12 +411,12 @@
     <div class="container">
       <div class="section-label">系统策划能力</div>
       <h2 class="section-title">用系统的眼光拆解游戏</h2>
-      <p class="section-desc">Core Loop · 经济系统 · 养成线设计 — 不只是分析，更是可迁移的方法论</p>
+      <p class="section-desc">选取已完成的系统拆解，说明循环、资源与养成如何相互作用。</p>
 
       <div class="system-grid">
 
         <!-- 系统拆解 1：崩坏星穹铁道 -->
-        <div class="system-card" onclick="location.href='analysis-star-rail-system.html'">
+        <div class="system-card" onclick="location.href='analysis-star-rail-system.html'" style="grid-column:1 / -1;">
           <span class="system-card-tag">SYSTEM MECHANICS</span>
           <h3>崩坏·星穹铁道</h3>
           <p class="system-card-subtitle">回合制 RPG · 1031天深度体验</p>
@@ -437,29 +425,13 @@
             <span class="system-focus-item">经济系统设计</span>
             <span class="system-focus-item">三大养成线分析</span>
           </div>
-          <div class="system-card-quote">"遗器系统的随机性是长草期活跃度的解决方案"</div>
+          <div class="system-card-quote">遗器随机词条如何延长养成目标，又会带来怎样的重复劳动？</div>
           <span class="system-card-link">
             阅读系统拆解
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
           </span>
         </div>
 
-        <!-- 系统拆解 2：原神 -->
-        <div class="system-card" onclick="location.href='analysis-genshin-system.html'">
-          <span class="system-card-tag">SYSTEM MECHANICS</span>
-          <h3>原神</h3>
-          <p class="system-card-subtitle">开放世界 RPG · 1583天深度体验</p>
-          <div class="system-card-focus">
-            <span class="system-focus-item">开放世界激励设计</span>
-            <span class="system-focus-item">角色驱动 vs 探索驱动</span>
-            <span class="system-focus-item">圣遗物系统反思</span>
-          </div>
-          <div class="system-card-quote">"确定性不如反馈感重要，玩家需要知道自己走了多远"</div>
-          <span class="system-card-link">
-            阅读系统拆解
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-          </span>
-        </div>
       </div>
 
       <!-- 自研项目系统文档示例 -->
@@ -467,9 +439,9 @@
         <div class="system-doc-icon">📐</div>
         <div class="system-doc-content">
           <h3>自研项目系统文档示例</h3>
-          <p>《时间当铺》系统设计文档 — 从机制设计到文档落地（Core Loop / 数据结构 / 状态机 / QA 文档）</p>
+          <p>《零点末班车》游戏策划案，包含调度结算、五夜关卡、跨夜分支与验收用例。</p>
         </div>
-        <a href="time-pawnshop-system.html" class="btn btn-primary" style="white-space:nowrap;">
+        <a href="games/last-train-design.html" class="btn btn-primary" style="white-space:nowrap;">
           查看文档
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
         </a>
@@ -1182,8 +1154,8 @@
           <div class="section-label">关于我</div>
           <h2 class="section-title">会写代码的游戏策划</h2>
           <p class="about-text">
-            深圳技术大学计算机科学专业，2025 届应届生。
-            做过《时间当铺》《蟹化进化2》《废土快递》——从想法到策划文档到跑起来的 Demo，全是自己折腾出来的。
+            深圳技术大学计算机科学专业，2025 年本科毕业。
+            做过《零点末班车》《蟹化进化2》《废土快递》——从想法到策划文档到跑起来的 Demo，全是自己折腾出来的。
           </p>
           <p class="about-text">
             玩原神不是为了抽卡，是想搞清楚米哈游的数值策划怎么设计的。
@@ -1240,7 +1212,7 @@
       <div class="footer-inner">
         <div class="footer-left">
           <div class="footer-logo">盛洁</div>
-          <p>深圳技术大学 · 计算机科学 · 2025 届</p>
+          <p>深圳技术大学 · 计算机科学 · 2025 年本科毕业</p>
         </div>
         <div class="footer-links">
           <a href="mailto:sj200403272021@163.com">sj200403272021@163.com</a>
@@ -1255,6 +1227,38 @@
       </div>
     </div>
   </footer>
+
+  <script>
+    (() => {
+      const header = document.querySelector('.site-header');
+      const toggle = document.querySelector('.mobile-nav-toggle');
+      const nav = document.getElementById('portfolio-nav');
+      if (!header || !toggle || !nav) return;
+
+      const setMenu = (open) => {
+        header.classList.toggle('nav-open', open);
+        document.body.classList.toggle('nav-locked', open);
+        toggle.setAttribute('aria-expanded', String(open));
+        toggle.setAttribute('aria-label', open ? '关闭导航菜单' : '打开导航菜单');
+      };
+
+      toggle.addEventListener('click', () => {
+        setMenu(toggle.getAttribute('aria-expanded') !== 'true');
+      });
+
+      nav.querySelectorAll('a').forEach((link) => {
+        link.addEventListener('click', () => setMenu(false));
+      });
+
+      document.addEventListener('keydown', (event) => {
+        if (event.key === 'Escape') setMenu(false);
+      });
+
+      window.matchMedia('(min-width: 769px)').addEventListener('change', (event) => {
+        if (event.matches) setMenu(false);
+      });
+    })();
+  </script>
 
 </body>
 </html>

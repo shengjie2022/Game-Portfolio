@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>零点末班车 · 盛洁游戏策划作品集</title>
+  <meta name="description" content="一款五夜铁路调度游戏。每夜一班车，座位、燃料和接应时限决定今晚怎么走。被送到东岸的人，会在后面几夜改变你能走的路。">
+  <meta property="og:title" content="零点末班车 · 盛洁游戏策划作品集">
+  <meta property="og:description" content="一款五夜铁路调度游戏。每夜一班车，座位、燃料和接应时限决定今晚怎么走。被送到东岸的人，会在后面几夜改变你能走的路。">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://shengjie2022.github.io/Game-Portfolio/assets/last-train/seats.webp">
+  <link rel="stylesheet" href="../styles/editorial.css">
+</head>
+<body>
+  <a class="skip" href="#content">跳到正文</a>
+  <header class="site-header">
+    <div class="nav wrap">
+      <a class="signature" href="../index.html">盛洁 <span>游戏策划作品集</span></a>
+      <nav class="nav-links" aria-label="主导航"><a href="../index.html#games">项目</a><a href="../index.html#docs">策划文档</a><a href="../index.html#reflection">设计分析</a><a href="../index.html#about">关于</a></nav>
+    </div>
+  </header>
+  <main id="content" class="wrap ">
+    <header class="page-top">
+      <p class="breadcrumbs"><a href="../index.html#games">返回作品集</a></p>
+<span class="eyebrow">Unity 叙事策略原型 · 0.6.0</span>
+      <h1>零点末班车</h1>
+      <p class="lede">一款五夜铁路调度游戏。每夜一班车，座位、燃料和接应时限决定今晚怎么走。被送到东岸的人，会在后面几夜改变你能走的路。</p>
+      <div class="actions"><a class="button" href="../assets/last-train/last-train-windows-0.6.0.zip" download>下载 Windows 试玩 · 32 MB</a><a class="button secondary" href="#case-study">看第二夜策划复盘</a><a class="button secondary" href="last-train-design.html">阅读策划案</a></div><dl class="facts"><div><dt>平台</dt><dd>Windows</dd></div><div><dt>版本</dt><dd>Unity 2022.3.22f1</dd></div><div><dt>内容</dt><dd>五夜故事和挑战码模式</dd></div></dl>
+    </header>    <section class="section ">
+      <h2>这趟车给谁留座</h2>
+<figure class="figure"><img src="../assets/last-train/seats.webp" alt="第二夜名册同时显示旧街少上车一人及避难所多上车一人" width="1440" height="900" decoding="async"><figcaption>第二夜的实机画面。旧街少上一人，避难所三口之家才能一同上车。</figcaption></figure>      <p>地图先回答能不能走，候车名册再回答谁会上车。决定发车前，可以改路线、更换随车人员或为下一站预留座位。每次改动都在名册里显示具体影响。</p>
+    </section>    <section class="section reading" id="case-study">
+      <h2>第二夜：同一起点，两种后果</h2>
+      <p>策划问题是：玩家会为了下一夜的可能性，放弃今晚能送走的一个人吗？分支按实际送抵的人结算。只接来函、没有把人送到东岸，不会开启对应后续。</p>
+      <p>以下对照使用故事模式固定人数：第一夜同走「总站 → 旧街 → 机修库 → 桥头 → 东岸」，选择折叠座椅。第二夜均从 5 点储备、5 座、4 点基础燃料开始，接取对应来函。两条路线均由游戏的 C# 规则模型核对。</p>
+      <div class="table-wrap"><table>
+        <thead><tr><th scope="col">第二夜的选择</th><th scope="col">水厂工人</th><th scope="col">避难所一家</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">路线与代价</th><td>旧街 → 机修库 → 桥头；油耗 4，无需抢修。</td><td>旧街 → 避难所 → 桥头；油耗 4，抢修信号花 1 点储备。</td></tr>
+          <tr><th scope="row">当夜结果</th><td>送抵旧街 2 人、水厂 2 人，共 4 人。</td><td>送抵旧街 2 人、一家 3 人，共 5 人；一家在 23:30 准点上车。</td></tr>
+          <tr><th scope="row">第三夜获得</th><td>储备为 7；货运线开放，来函奖励使燃料上限为 5。</td><td>储备为 4；来函奖励使座位上限为 6，苏雅留下限时送信委托。</td></tr>
+        </tbody>
+      </table></div>
+      <p>水厂线当夜少救一人，却给次夜留下更多储备和一条近路；避难所线抢修后多救一人，并把送信责任带到第三夜。奖励刻意不做成同一种数值。发车前的名册预报和到站时间让损失可见，第三夜的地图与来函再把选择兑现。</p>
+      <div class="note"><p><strong>验证边界：</strong>同一起点的路线、上客、资源与分支已经通过规则检查。独立玩家是否看懂取舍、是否愿意重开，目前还没有观察结果，不能据此宣称两条路线已平衡。</p></div>
+      <h3>下一轮会观察什么</h3>
+      <p>让首次接触的玩家独立玩到第三夜，记录他们是否主动留座、如何描述第二夜与第三夜的联系。如果多数人只选水厂线，先辨别是避难所收益偏弱，还是抢修费用和送信后续没有讲清；分别用数值调整或预报、回执改版来处理。复测重点是选择理由的变化。</p>
+      <div class="actions"><a class="button" href="../assets/last-train/last-train-windows-0.6.0.zip" download>下载试玩并核对</a><a class="button secondary" href="last-train-design.html#section-3">查看分支规则</a></div>
+    </section>    <section class="section ">
+      <h2>从上一夜带来的后续</h2>
+      <p>第二夜的委托给调度员一个优先目标。分支则按最终送抵的人结算。一趟车送齐水厂工人，下一夜会有一条可走的货运线。若接齐避难所一家，苏雅会请列车替他们送回钥匙。第三夜的选择继续写进各自的后日谈。</p><div class="photo-grid"><figure class="figure"><img src="../assets/last-train/freight.webp" alt="第三夜货运线开放的调度图" width="1440" height="900" loading="lazy" decoding="async"><figcaption>货运线从机修库直接连到东岸终点。</figcaption></figure><figure class="figure"><img src="../assets/last-train/letter.webp" alt="第三夜苏雅的限时送信委托" width="1440" height="900" loading="lazy" decoding="async"><figcaption>钥匙随信交给门房。到站时间决定是否送达。</figcaption></figure></div>
+    </section>    <section class="section ">
+      <h2>洪水之后</h2>
+<figure class="figure"><img src="../assets/last-train/flood.webp" alt="第四夜线路图标出洪水断轨、两处抢修点与旧街便线" width="1440" height="900" loading="lazy" decoding="async"><figcaption>第四夜只能选一处信号抢修。旧街便线可绕行。</figcaption></figure>      <p>这夜封掉常走的机修库线路。玩家可以抢修医院或避难所，也可以少接一站，走便线过河。留下低成本路线，允许前几夜耗尽储备的玩家继续走完故事。</p>
+    </section>    <section class="section reading" id="play">
+      <h2>试玩说明</h2>
+      <p>下载后完整解压，运行 LastTrain.exe。进入标题页后选择「开始五夜故事」。旧存档可继续，沿用旧版线路和剧情。开始新故事会替换当前自动存档。</p>
+      <p>本页展示的是 Windows 原型。已检查两条分支、抢修选择、存档恢复和 40 组挑战码。首次发车用时和重玩意愿留待独立试玩观察。</p><div class="actions"><a class="button" href="../assets/last-train/last-train-windows-0.6.0.zip" download>下载 Windows 试玩 · 32 MB</a></div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>盛洁 · 游戏策划作品集</p>
+      <a href="mailto:sj200403272021@163.com">sj200403272021@163.com</a>
+    </div>
+  </footer>
+</body>
+</html>

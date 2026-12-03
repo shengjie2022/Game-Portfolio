@@ -137,6 +137,95 @@ img { max-width: 100%; display: block; }
 .nav-contact:hover { opacity: 0.9; }
 .nav-contact::after { display: none; }
 
+.mobile-nav-toggle {
+  display: none;
+  width: 42px;
+  height: 42px;
+  padding: 10px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  background: var(--bg-card);
+  color: var(--text-primary);
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.mobile-nav-toggle span {
+  display: block;
+  width: 20px;
+  height: 2px;
+  border-radius: 2px;
+  background: currentColor;
+  transition: transform var(--transition), opacity var(--transition);
+}
+
+@media (max-width: 768px) {
+  .has-mobile-nav .header-inner { padding: 0 18px; }
+  .has-mobile-nav .mobile-nav-toggle { display: flex; }
+
+  .has-mobile-nav .header-nav {
+    position: absolute;
+    top: 60px;
+    left: 0;
+    right: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 4px;
+    padding: 12px 18px 18px;
+    background: rgba(12, 12, 20, 0.98);
+    border-bottom: 1px solid var(--border);
+    box-shadow: var(--shadow-md);
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-10px);
+    pointer-events: none;
+    transition: opacity var(--transition), transform var(--transition), visibility var(--transition);
+  }
+
+  .has-mobile-nav .nav-link {
+    display: block;
+    padding: 11px 12px;
+    border-radius: var(--radius-sm);
+    font-size: 15px;
+    line-height: 1.4;
+    white-space: nowrap;
+  }
+
+  .has-mobile-nav .nav-link:hover,
+  .has-mobile-nav .nav-link:focus-visible {
+    background: var(--bg-card-hover);
+  }
+
+  .has-mobile-nav .nav-contact {
+    margin-top: 6px;
+    text-align: center;
+  }
+
+  .has-mobile-nav .site-header.nav-open .header-nav {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+    pointer-events: auto;
+  }
+
+  .has-mobile-nav .site-header.nav-open .mobile-nav-toggle span:nth-child(1) {
+    transform: translateY(7px) rotate(45deg);
+  }
+  .has-mobile-nav .site-header.nav-open .mobile-nav-toggle span:nth-child(2) { opacity: 0; }
+  .has-mobile-nav .site-header.nav-open .mobile-nav-toggle span:nth-child(3) {
+    transform: translateY(-7px) rotate(-45deg);
+  }
+
+  .has-mobile-nav.nav-locked { overflow: hidden; }
+}
+
+@media (max-width: 420px) {
+  .has-mobile-nav .logo-role { display: none; }
+}
+
 /* === Hero === */
 .hero {
   min-height: 100vh;
