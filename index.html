@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>盛洁 · 游戏作品集</title>
-  <link rel="stylesheet" href="styles/main.css?v=20261116">
+  <link rel="stylesheet" href="styles/main.css?v=20261206">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;700&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
   <meta name="description" content="盛洁的游戏策划作品集 · 3 款可游玩 Demo · 1 份完整 GDD · 深圳技术大学计算机科学">
@@ -109,7 +109,7 @@
     <div class="container">
       <div class="section-label">游戏作品</div>
       <h2 class="section-title">可游玩 · 可体验</h2>
-      <p class="section-desc">《零点末班车》提供 Windows 下载试玩，另外两款作品可在浏览器游玩。</p>
+      <p class="section-desc">《零点末班车》《蟹化进化2》提供 Windows 下载试玩；《废土快递》可在浏览器体验。</p>
 
       <div class="games-list">
 
@@ -169,21 +169,21 @@
         <!-- 蟹化进化2 -->
         <div class="game-card game-card-right">
           <div class="game-card-visual">
-            <div class="game-preview game-preview-crab" id="preview-crab">
+            <a class="game-preview game-preview-crab" id="preview-crab" href="games/crab-evolution.html" aria-label="查看蟹化进化2 Unity 试玩版">
               <div class="preview-content">
                 <div class="preview-label">🦀 蟹化进化2</div>
-                <div class="preview-hint">点击开始游戏</div>
+                <div class="preview-hint">Unity 2D · Windows 试玩版 1.0.5</div>
               </div>
               <div class="preview-particles">
                 <span></span><span></span><span></span>
                 <span></span><span></span><span></span>
               </div>
-            </div>
+            </a>
             <div class="game-tags">
               <span class="tag tag-genre">进化生存</span>
               <span class="tag tag-genre">Roguelite</span>
-              <span class="tag tag-tech">Electron</span>
-              <span class="tag tag-biz">买断制构想</span>
+              <span class="tag tag-tech">Unity 2D</span>
+              <span class="tag tag-biz">Windows 试玩 1.0.5</span>
             </div>
           </div>
           <div class="game-card-body">
@@ -191,41 +191,42 @@
               <h3 class="game-title">蟹化进化2</h3>
               <span class="game-year">2026.01 – 进行中</span>
             </div>
-            <p class="game-subtitle">Everything is Crab · 进化生存 Roguelite</p>
+            <p class="game-subtitle">生态进化动作 Roguelite · Unity 2D 垂直切片</p>
             <p class="game-desc">
-              可玩的 Roguelite 进化原型。吞噬生物、选择进化分支，拥抱或反抗「蟹化宿命」。基于 JavaScript + Canvas 2D 实现，商业化仍是策划构想。
+              从无壳幼体出发，捕食、选择进化并面对天敌。潮鳍与礁钳的互斥选择会改变行动方式；搁浅鱼群事件让即时收益与后续风险落到同一局游戏里。当前提供五分钟核心循环的 Windows 试玩版。
             </p>
             <div class="game-highlights">
               <div class="highlight">
                 <span class="highlight-icon">🧬</span>
                 <div>
-                  <div class="highlight-title">34 节点进化树</div>
-                  <div class="highlight-desc">4 大生物群系 × 40 种生物配置 × 40 条生态关系</div>
+                  <div class="highlight-title">46 个进化节点</div>
+                  <div class="highlight-desc">四片生态区、12 种具名生物；猎物来源影响后续进化候选</div>
                 </div>
               </div>
               <div class="highlight">
                 <span class="highlight-icon">🦀</span>
                 <div>
-                  <div class="highlight-title">蟹化值机制</div>
-                  <div class="highlight-desc">0–15 分支决策，蟹化/反蟹化两条完全不同的终极形态路线</div>
+                  <div class="highlight-title">选择后的操作试炼</div>
+                  <div class="highlight-desc">潮鳍追入深水，礁钳在浅水牵回猎物；路线取舍可直接试玩</div>
                 </div>
               </div>
               <div class="highlight">
-                <span class="highlight-icon">💰</span>
+                <span class="highlight-icon">🌊</span>
                 <div>
-                  <div class="highlight-title">局外成长与商业化构想</div>
-                  <div class="highlight-desc">Gene Bank 用于跨局解锁；买断与 DLC 路线尚未验证</div>
+                  <div class="highlight-title">五种战斗构筑</div>
+                  <div class="highlight-desc">毒蚀、反伤、流血、墨雾与吞噬，配合生态事件和潮汐巨兽</div>
                 </div>
               </div>
             </div>
             <div class="game-card-footer">
               <a href="games/crab-evolution.html" class="btn btn-primary">
-                <span>游玩 & 策划文档</span>
+                <span>查看项目与试玩</span>
                 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                   <path d="M5 12h14M12 5l7 7-7 7"/>
                 </svg>
               </a>
-              <a href="https://github.com/shengjie2022/carcinization-evolution-2" target="_blank" class="btn btn-outline">
+              <a href="https://github.com/shengjie2022/everything-is-crab/releases/download/v1.0.5-demo/CrabEvolution2-Windows-1.0.5.zip" class="btn btn-outline" aria-label="下载蟹化进化2 Windows 试玩版">下载 Windows 版</a>
+              <a href="https://github.com/shengjie2022/everything-is-crab" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
                 <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
                   <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.62.87 1.08 1.845 2.835 1.31 3.53 1.005.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/>
                 </svg>

@@ -8,7 +8,7 @@
 |------|------|--------|------|
 | [零点末班车](./games/last-train.html) | 叙事策略 | Unity | Windows 试玩 0.6.0 |
 | [废土快递](./games/wasteland.html) | Roguelike 经营 | Electron | 📐 策划文档 |
-| [蟹化进化2](./games/crab-evolution.html) | Roguelite 进化 | Electron | 📐 策划文档 |
+| [蟹化进化2](./games/crab-evolution.html) | 生态进化动作 Roguelite | Unity 2D | Windows 试玩 1.0.5 |
 
 ## 本地运行
 
@@ -44,7 +44,7 @@ portfolio/
 └── games/
     ├── last-train.html      # 零点末班车（Windows 试玩 + 策划案）
     ├── wasteland.html      # 废土快递（策划文档）
-    └── crab-evolution.html # 蟹化进化2（策划文档）
+    └── crab-evolution.html # 蟹化进化2（Unity 试玩与设计）
 ```
 
 ## 游戏托管
@@ -52,7 +52,7 @@ portfolio/
 各游戏源码托管在独立仓库：
 - 零点末班车提供 [Windows 试玩包](./assets/last-train/last-train-windows-0.6.0.zip) 和 [策划案](./games/last-train-design.html)。
 - 废土快递: https://github.com/shengjie2022/wasteland-express
-- 蟹化进化2: https://github.com/shengjie2022/carcinization-evolution-2
+- 蟹化进化2: https://github.com/shengjie2022/everything-is-crab/releases/tag/v1.0.5-demo
 
 ---
 盛洁 · 深圳技术大学 · 计算机科学与技术 · 2025 年本科毕业

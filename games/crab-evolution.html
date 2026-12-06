@@ -3,350 +3,174 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>蟹化进化2 · 盛洁游戏作品集</title>
-  <link rel="stylesheet" href="../styles/main.css">
+  <title>蟹化进化 2 · Unity 2D 试玩版 | 盛洁游戏作品集</title>
+  <meta name="description" content="《蟹化进化 2》Unity 2D 生态进化动作游戏。查看设计思路、实机画面，下载 Windows 1.0.5 试玩版与 Unity 工程。">
+  <link rel="stylesheet" href="../styles/main.css?v=20261206">
+  <link rel="stylesheet" href="../styles/crab.css?v=20261206">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;700&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
-  <meta name="description" content="蟹化进化2 Everything is Crab — Canvas 2D Roguelite 原型，现有34个进化节点与4种生物群系；商业化方案仍在规划中。">
 </head>
-<body>
-
+<body class="has-mobile-nav">
   <header class="site-header">
     <div class="header-inner">
-      <a href="../index.html" class="logo">
-        <span class="logo-bracket">[</span><span class="logo-name">盛洁</span><span class="logo-role">· 游戏策划</span><span class="logo-bracket">]</span>
-      </a>
-      <nav class="header-nav">
+      <a href="../index.html" class="logo"><span class="logo-name">盛洁</span><span class="logo-role">游戏作品集</span></a>
+      <button class="mobile-nav-toggle" type="button" aria-label="打开导航菜单" aria-expanded="false" aria-controls="portfolio-nav">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="header-nav" id="portfolio-nav" aria-label="项目导航">
         <a href="../index.html#games" class="nav-link">全部作品</a>
-        <a href="../index.html#about" class="nav-link">关于我</a>
+        <a href="#download" class="nav-link">下载试玩</a>
+        <a href="#design" class="nav-link">设计拆解</a>
         <a href="mailto:sj200403272021@163.com" class="nav-link nav-contact">联系我</a>
       </nav>
     </div>
   </header>
 
-  <section class="game-page-header" style="background: linear-gradient(135deg, #1a0a2e 0%, #2d1b4e 50%, #4a1942 100%);">
-    <div class="game-page-hero-bg"></div>
-    <div class="game-page-hero-content container">
-      <div class="game-page-meta">
-        <span class="tag tag-genre">进化生存</span>
-        <span class="tag tag-genre">Roguelite</span>
-        <span class="tag tag-tech">Electron</span>
-        <span class="tag tag-biz">买断与 DLC：规划</span>
-        <span class="tag" style="background:rgba(255,107,107,0.15);color:#ff8a8a;border:1px solid rgba(255,107,107,0.3);">独立策划 & 商业化方案</span>
-      </div>
-      <h1 class="game-page-title">蟹化进化2</h1>
-      <p class="game-page-subtitle">
-        Everything is Crab · Roguelite 进化游戏原型<br>
-        吞噬万物，自由进化，拥抱或反抗你的「蟹化宿命」<br>
-        34 节点进化树 · 4 大生物群系 · 40 种生物 · 40 条生态关系<br>
-        2026.01–至今 · 可玩原型持续迭代
-      </p>
-      <p style="font-size:12px;color:rgba(255,255,255,0.5);margin:0 0 16px;">独立完成策划、程序与程序化视觉；基于 JavaScript + Canvas 2D 实现，使用 Electron 打包桌面版</p>
-      <div class="game-page-actions">
-        <a href="#play" class="btn btn-primary"><span>🎮 立即游玩</span></a>
-        <a href="#design" class="btn btn-ghost"><span>📐 策划文档</span></a>
-        <a href="crab-evolution-design.html" class="btn btn-ghost" style="background:rgba(255,107,107,0.12);border-color:rgba(255,107,107,0.3);color:#ff8a8a;"><span>⚙️ 系统设计文档</span></a>
-        <a href="https://github.com/shengjie2022/carcinization-evolution-2" target="_blank" class="btn btn-outline">
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.62.87 1.08 1.845 2.835 1.31 3.53 1.005.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
-          源码
-        </a>
-      </div>
-    </div>
-  </section>
-
-  <!-- 试玩区 -->
-  <section class="game-page-section" id="play" style="padding-top:60px;">
-    <div class="container">
-      <div class="section-header">
-        <div class="section-label">Live Demo</div>
-        <h2>直接在浏览器游玩</h2>
-        <p>无需下载，点击即玩。WASD移动 | 鼠标攻击 | E吞噬 | Tab进化</p>
-      </div>
-      <div class="play-zone">
-        <div class="play-zone-header">
-          <div class="play-zone-title">
-            <span class="play-zone-dot"></span>
-            蟹化进化2 · HTML5 Canvas + ES Modules
-          </div>
-          <a href="crab/web-index.html" target="_blank" class="btn btn-outline" style="padding:4px 12px;font-size:12px;">
-            在新窗口打开
-          </a>
+  <main>
+    <section class="game-page-header crab-hero">
+      <div class="game-page-hero-bg"></div>
+      <div class="game-page-hero-content container">
+        <div class="game-page-meta">
+          <span class="tag tag-genre">生态进化动作 Roguelite</span>
+          <span class="tag tag-tech">Unity 2D</span>
+          <span class="tag tag-biz">Windows 试玩版 1.0.5</span>
         </div>
-        <iframe
-          src="crab/web-index.html"
-          title="蟹化进化2"
-          sandbox="allow-scripts allow-same-origin"
-          style="width:100%;height:660px;border:none;display:block;background:#0a0a14;">
-        </iframe>
-      </div>
-    </div>
-  </section>
-
-  <!-- 项目概况 -->
-  <section class="game-page-section">
-    <div class="container">
-      <div class="section-header">
-        <div class="section-label">Project Overview</div>
-        <h2>项目概况</h2>
-      </div>
-      <div class="doc-card-grid">
-        <div class="doc-card">
-          <div class="doc-icon">🎮</div>
-          <h3>游戏类型</h3>
-          <p>Roguelite 进化生存原型。玩家在程序化生成的生态系统中吞噬其他生物，获得基因片段，自由选择进化方向；买断定价仍是规划。</p>
+        <h1 class="game-page-title">蟹化进化 2</h1>
+        <p class="game-page-subtitle crab-intro">从无壳幼体进入潮线。吃下什么，会影响下一次进化；选择怎样适应水域，也决定你要怎样亲手捕到猎物。</p>
+        <div class="game-page-actions">
+          <a class="btn btn-primary" href="https://github.com/shengjie2022/everything-is-crab/releases/download/v1.0.5-demo/CrabEvolution2-Windows-1.0.5.zip">下载 Windows 试玩版</a>
+          <a class="btn btn-outline" href="https://github.com/shengjie2022/everything-is-crab/releases/download/v1.0.5-demo/CrabEvolution2-Unity-Project-1.0.5.zip">下载 Unity 工程</a>
+          <a class="btn btn-ghost" href="https://github.com/shengjie2022/everything-is-crab" target="_blank" rel="noopener noreferrer">查看源码</a>
         </div>
-        <div class="doc-card">
-          <div class="doc-icon">🧬</div>
-          <h3>核心循环</h3>
-          <p>吞噬生物 → 获得基因 → 选择进化节点 → 强化 / 蟹化 → 探索新群系 → 面对更强捕食者 → 死亡 → Gene Bank 继承 → 新一轮</p>
-        </div>
-        <div class="doc-card">
-          <div class="doc-icon">💰</div>
-          <h3>商业化构想（未上线）</h3>
-          <p>曾拟定买断定价与新群系 DLC 路线。当前可玩的内容是进化生存原型；价格、DLC 和留存效果均未经过市场验证。</p>
-        </div>
-        <div class="doc-card">
-          <div class="doc-icon">📅</div>
-          <h3>当前进度</h3>
-          <p>2026.01–至今持续迭代。已完成 Canvas 2D 游戏框架、34 节点进化树、40 种生物配置和 4 大程序化生成群系。</p>
-        </div>
+        <p class="crab-version-note">作品集玩法验证版 · 单人 · Unity 2022.3.22f1 · 尚未进入公测</p>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- 核心系统设计 -->
-  <section class="game-page-section" id="design">
-    <div class="container">
-      <div class="section-header">
-        <div class="section-label">Core Systems</div>
-        <h2>核心系统设计</h2>
-        <p>进化树 · AI 状态机 · 生态关系网络 · 商业化设计</p>
-      </div>
+    <section class="crab-showcase container" aria-label="实机画面">
+      <figure class="crab-shot crab-shot-main">
+        <img src="../assets/crab/canvas-world-1.0.5.png" alt="Unity 2D 海岸场景，显示软体幼体、海草鱼、寄居蟹、电鳐与局内 HUD" width="1280" height="720" fetchpriority="high">
+        <figcaption>1.0.5 实机画面：正交 2D 场景与 Unity Canvas 界面</figcaption>
+      </figure>
+    </section>
 
-      <!-- 进化树 -->
-      <div class="doc-card" style="margin-bottom:32px;">
-        <div class="doc-icon">🧬</div>
-        <h3>34 节点进化树设计</h3>
-        <p>进化树由 4 条常规分支和 5 个隐藏进化节点组成，玩家每局可解锁 6–10 个节点，进化方向受「蟹化值」影响：</p>
-        <table class="data-table" style="margin-top:16px;">
-          <thead><tr><th>分支</th><th>节点数</th><th>设计方向</th><th>蟹化值影响</th></tr></thead>
-          <tbody>
-            <tr><td>节肢动物</td><td>9</td><td>螯、硬壳、侧行与再生</td><td>主要蟹化来源</td></tr>
-            <tr><td>软体动物</td><td>7</td><td>触手、墨汁、伪装与深渊形态</td><td>不增加蟹化值</td></tr>
-            <tr><td>脊椎动物</td><td>7</td><td>脊椎、颌骨、四肢与龙化</td><td>不增加蟹化值</td></tr>
-            <tr><td>特殊进化</td><td>5</td><td>光合、晶体、真菌与混沌形态</td><td>支持反蟹化路线</td></tr>
-            <tr><td>隐藏进化</td><td>5</td><td>手枪虾、灯塔水母、水熊虫等</td><td>特定条件解锁</td></tr>
-          </tbody>
-        </table>
-        <p style="margin-top:14px;font-size:13px;color:var(--text-secondary);">
-          <strong style="color:var(--accent-2);">两条蟹化路线：</strong>①「完全蟹化」— 外骨骼硬化、节肢化，最终进化为终极螃蟹形态 ②「半蟹化」— 保留部分原特征，蟹化作为能力强化手段
-          <br>
-          <strong style="color:var(--accent-3);">反蟹化路线：</strong>拒绝蟹化，进化出对抗蟹化诅咒的特殊能力，解锁隐藏终局
-        </p>
-      </div>
-
-      <!-- AI状态机 -->
-      <div class="doc-card" style="margin-bottom:32px;">
-        <div class="doc-icon">🤖</div>
-        <h3>40 种生物 AI 配置</h3>
-        <p>生物 NPC 共享有限状态机（FSM），再通过感知半径、攻击欲望、逃跑阈值等参数表现物种差异：</p>
-        <div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:14px;margin-bottom:14px;">
-          <span class="about-tag">Wander（游荡）</span>
-          <span class="about-tag">Hunt（捕猎）</span>
-          <span class="about-tag">Attack（攻击）</span>
-          <span class="about-tag">Flee（逃跑）</span>
-          <span class="about-tag">Recover（恢复）</span>
+    <section class="game-page-section" id="download">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-label">Play the build</div>
+          <h2>下载试玩</h2>
+          <p>Windows 包完整解压后运行 CrabEvolution2.exe。浏览器里的旧原型不代表当前 Unity 版本。</p>
         </div>
-        <p style="font-size:13px;color:var(--text-secondary);">
-          40 种生物分别配置血量、攻击、移速、感知范围、食性与栖息群系，共用行为系统并叠加物种专属逻辑。
-        </p>
-      </div>
-
-      <!-- 生态关系网络 -->
-      <div class="doc-card" style="margin-bottom:32px;">
-        <div class="doc-icon">🌿</div>
-        <h3>40 条生态关系</h3>
-        <p>4 大生物群系（热带雨林 / 干旱沙漠 / 冰封苔原 / 海洋深处）共用捕食、竞争、共生、寄生与食腐关系网络：</p>
-        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-top:16px;">
-          <div style="background:var(--bg-secondary);padding:14px;border-radius:8px;">
-            <div style="font-weight:600;margin-bottom:6px;">🐟 捕食关系</div>
-            <div style="font-size:12px;color:var(--text-secondary);">食物链层级，大鱼吃小鱼，顶级捕食者有专属 AI 行为</div>
+        <div class="crab-download-grid">
+          <div class="doc-card">
+            <h3>Windows 试玩版 · 1.0.5</h3>
+          <p>从软体幼体开始，完成潮线分支与操作试炼，经历生态事件，并在第五分钟迎战潮汐巨兽。一局约六分钟。</p>
+            <a class="btn btn-primary" href="https://github.com/shengjie2022/everything-is-crab/releases/download/v1.0.5-demo/CrabEvolution2-Windows-1.0.5.zip">下载试玩包</a>
           </div>
-          <div style="background:var(--bg-secondary);padding:14px;border-radius:8px;">
-            <div style="font-weight:600;margin-bottom:6px;">🤝 共生关系</div>
-            <div style="font-size:12px;color:var(--text-secondary);">附着生物获得庇护，宿主获得共生能力（如清洁虾）</div>
-          </div>
-          <div style="background:var(--bg-secondary);padding:14px;border-radius:8px;">
-            <div style="font-weight:600;margin-bottom:6px;">🏴 竞争关系</div>
-            <div style="font-size:12px;color:var(--text-secondary);">同生态位物种争夺资源，弱势方被迫改变食性或迁徙</div>
-          </div>
-          <div style="background:var(--bg-secondary);padding:14px;border-radius:8px;">
-            <div style="font-weight:600;margin-bottom:6px;">🦠 寄生关系</div>
-            <div style="font-size:12px;color:var(--text-secondary);">寄生虫削弱宿主，玩家可选择寄生进化路线获得独特能力</div>
-          </div>
-          <div style="background:var(--bg-secondary);padding:14px;border-radius:8px;">
-            <div style="font-weight:600;margin-bottom:6px;">🔄 分解者</div>
-            <div style="font-size:12px;color:var(--text-secondary);">清理死亡生物残骸，返还环境资源，维持生态平衡</div>
-          </div>
-          <div style="background:var(--bg-secondary);padding:14px;border-radius:8px;">
-            <div style="font-weight:600;margin-bottom:6px;">🏠 栖息地</div>
-            <div style="font-size:12px;color:var(--text-secondary);">生物依赖特定微环境，玩家可通过改造地形吸引/驱赶生物</div>
+          <div class="doc-card">
+            <h3>Unity 工程 · 2022.3.22f1</h3>
+            <p>可在 Unity Hub 中打开工程，进入 Assets/Scenes/CrabEvolution.unity 并点击 Play。工程包含代码、场景、截图和策划记录。</p>
+            <a class="btn btn-outline" href="https://github.com/shengjie2022/everything-is-crab/releases/download/v1.0.5-demo/CrabEvolution2-Unity-Project-1.0.5.zip">下载工程包</a>
           </div>
         </div>
-      </div>
-
-      <!-- 商业化设计 -->
-      <div class="doc-card">
-        <div class="doc-icon">💰</div>
-        <h3>买断制与 DLC 构想（未验证）</h3>
-        <p>以下为拟讨论的商业方案，不代表已经上线或有购买数据支撑：</p>
-        <table class="data-table" style="margin-top:16px;">
-          <thead><tr><th>商业化组件</th><th>内容</th><th>设计目的</th></tr></thead>
-          <tbody>
-            <tr><td>买断制定价</td><td>¥28–38（Early Access 折扣）</td><td>降低尝试门槛，扩大用户基数</td></tr>
-            <tr><td>Gene Bank</td><td>永久解锁已获得基因 / 进化路线</td><td>解决 Roguelite 通关即流失问题</td></tr>
-            <tr><td>DLC 新群系包</td><td>拟按版本扩充群系，定价待测</td><td>需要先验证原型留存与内容制作成本</td></tr>
-            <tr><td>皮肤 / 外观 DLC</td><td>仅改变视觉，不影响数值</td><td>是否有需求，需通过玩家反馈判断</td></tr>
-            <tr><td>挑战模式</td><td>免费更新，限时挑战（带动社交传播）</td><td>维持社区活跃度</td></tr>
-          </tbody>
-        </table>
-        <div class="quote-block" style="margin-top:20px;">
-          「Gene Bank 是整个商业模型的核心——玩家知道'死掉的努力不会白费'，才愿意反复挑战。」
+        <div class="crab-controls" aria-label="操作说明">
+          <span><kbd>WASD</kbd> 移动</span>
+          <span><kbd>鼠标</kbd> 瞄准</span>
+          <span><kbd>J / 左键</kbd> 攻击</span>
+          <span><kbd>Shift / 右键</kbd> 冲刺</span>
+          <span><kbd>Q / E</kbd> 使用 / 切换流派技</span>
+          <span><kbd>Tab / Esc</kbd> 谱系 / 暂停</span>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- 配置文档示例 -->
-  <section class="game-page-section">
-    <div class="container">
-      <div class="section-header">
-        <div class="section-label">Config Example</div>
-        <h2>配置文档示例</h2>
-        <p>进化节点配置 · AI状态机配置</p>
-      </div>
-
-      <div class="doc-card" style="margin-bottom:24px;">
-        <div class="doc-icon">🧬</div>
-        <h3>进化节点配置表示例</h3>
-        <p style="color:var(--text-secondary);font-size:14px;margin:8px 0 16px;">每个进化节点的具体定义，策划可在配置表里调整属性数值、解锁条件、前置节点，程序读取后自动更新进化树UI。</p>
-        <pre style="background:var(--bg-secondary);border-radius:8px;padding:20px;overflow-x:auto;font-size:12px;color:#a8d8b0;line-height:1.7;margin:0;font-family:'JetBrains Mono',monospace;"><code>{
-  "node_id": "node_12_heavy_claw",
-  "name": "重甲蟹钳",
-  "tier": 2,
-  "biome": "shallow_sea",
-  "prerequisites": ["node_08_base_claw"],
-  "crab_value": 3,           // 蟹化值 +3
-  "stats": {
-    "attack": 15,
-    "armor": 20,
-    "speed": -5
-  },
-  "abilities": ["claw_attack_heavy", "armor_passive"],
-  "visual": "heavy_claw_sprite",
-  "evolution_to": ["node_18_titan_claw", "node_20_defensive_shell"],
-  "description": "钳子演化为厚重的甲壳状武器，牺牲速度换取极致防御",
-  "ai_priority": "defensive",
-  "unlock_zone": "shallow_sea_depth_3"
-}</code></pre>
-      </div>
-
-      <div class="doc-card" style="margin-bottom:24px;">
-        <div class="doc-icon">🤖</div>
-        <h3>AI状态机配置表示例</h3>
-        <p style="color:var(--text-secondary);font-size:14px;margin:8px 0 16px;">每种生物的AI行为逻辑，定义在各种状态下会做什么、以及状态之间的转换条件。</p>
-        <pre style="background:var(--bg-secondary);border-radius:8px;padding:20px;overflow-x:auto;font-size:12px;color:#a8d8b0;line-height:1.7;margin:0;font-family:'JetBrains Mono',monospace;"><code>{
-  "species_id": "deer_01",
-  "name": "荒野鹿",
-  "states": {
-    "idle": {
-      "action": "graze",
-      "duration": [5, 12],          // 持续时间随机范围（秒）
-      "transitions": [
-        { "to": "alert", "condition": "detect_player" },
-        { "to": "flee", "condition": "player_distance < 30" }
-      ]
-    },
-    "alert": {
-      "action": "look_around",
-      "duration": [1, 3],
-      "transitions": [
-        { "to": "flee", "condition": "player_distance < 50" },
-        { "to": "idle", "condition": "no_threat_timer > 3" }
-      ]
-    },
-    "flee": {
-      "action": "run_away",
-      "speed_multiplier": 1.8,
-      "transitions": [
-        { "to": "idle", "condition": "player_distance > 80" }
-      ]
-    },
-    "feed": {
-      "action": "eat",
-      "priority": 2,                // 优先级，数值越高越优先
-      "transitions": [
-        { "to": "territorial", "condition": "player_distance < 20 AND player_enters_territory" }
-      ]
-    }
-  }
-}</code></pre>
-      </div>
-
-    </div>
-  </section>
-
-  <!-- 页面底部 -->
-  <section class="game-page-section">
-    <div class="container">
-      <div class="section-header">
-        <div class="section-label">Development</div>
-        <h2>技术实现</h2>
-      </div>
-      <div class="doc-card-grid">
-        <div class="doc-card">
-          <div class="doc-icon">⚡</div>
-          <h3>原生 Canvas 2D 游戏框架</h3>
-          <p>使用 JavaScript 实现渲染、输入、碰撞、AI 与程序化世界，不依赖 Unity/Unreal；Electron 仅用于打包桌面版。</p>
+    <section class="game-page-section crab-section-tinted" id="loop">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-label">Core loop</div>
+          <h2>把选择放进一局游戏</h2>
+          <p>路线、操作与后果相连：玩家需要用选出的能力完成目标，再承担获得资源的代价。</p>
         </div>
-        <div class="doc-card">
-          <div class="doc-icon">🔬</div>
-          <h3>程序化动画系统</h3>
-          <p>基于数学公式实时生成生物动画（正弦波/弹簧物理），替代预渲染 sprite，大幅减少美术资产需求。</p>
+        <div class="crab-timeline">
+          <div class="crab-step"><span>开局</span><h3>无壳幼体</h3><p>捕食与采集获得经验。肉能回血，也会留下气味，扩大掠食者的索敌范围；猎物来源影响后续进化候选。</p></div>
+          <div class="crab-step"><span>约 22 秒</span><h3>潮鳍或礁钳</h3><p>潮鳍要追入深水捕获标记鱼；礁钳要在浅水把标记鱼牵回两次。两条适应路线互斥，选择后还要亲手完成试炼。</p></div>
+          <div class="crab-step"><span>第 65 秒</span><h3>搁浅鱼群</h3><p>身在海岸时，可以吞食换取即时经验与变异物质，但气味上升并引来电鳐；放生则换取恢复和稍后的海岸回报。</p></div>
+          <div class="crab-step"><span>第 300 秒</span><h3>潮汐巨兽</h3><p>巨兽带有范围预警。击败它，或在它出现后再存活 75 秒，即可结束本局。</p></div>
         </div>
-        <div class="doc-card">
-          <div class="doc-icon">🌍</div>
-          <h3>程序化群系生成</h3>
-          <p>每局游戏群系布局、气候、资源分布均随机生成，配合预定义的生物权重表，保证每局体验不同但生态逻辑自洽。</p>
+        <div class="crab-shot-grid">
+          <figure class="crab-shot"><img src="../assets/crab/canvas-coast-1.0.5.png" alt="潮鳍与礁钳的互斥进化选择界面" width="1280" height="720" loading="lazy"><figcaption>潮线适应：路线决定试炼动作</figcaption></figure>
+          <figure class="crab-shot"><img src="../assets/crab/canvas-decision-1.0.5.png" alt="搁浅鱼群事件中吞食与放生的选择界面" width="1280" height="720" loading="lazy"><figcaption>生态事件：即时收益与后续风险</figcaption></figure>
         </div>
       </div>
-      <div style="margin-top:32px;display:flex;gap:12px;flex-wrap:wrap;">
-        <a href="https://github.com/shengjie2022/carcinization-evolution-2" target="_blank" class="btn btn-primary">
-          <span>查看完整源码</span>
-        </a>
-        <a href="../index.html#games" class="btn btn-ghost">← 返回作品集</a>
+    </section>
+
+    <section class="game-page-section" id="design">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-label">Design & implementation</div>
+          <h2>策划与实现范围</h2>
+          <p>我独立完成玩法设计、Unity 实现与程序生成视觉；当前版本用于验证核心循环和设计取舍。</p>
+        </div>
+        <div class="doc-card-grid">
+          <div class="doc-card"><div class="doc-icon">🌊</div><h3>生态与食性</h3><p>四片生态区、12 种具名普通生物。生物会采食、争夺肉块、追猎和逃离；肉块的来源参与食性亲和计算。</p></div>
+          <div class="doc-card"><div class="doc-icon">🧬</div><h3>进化与构筑</h3><p>46 个进化节点（含初始形态），升级时三选一。毒蚀、反伤、流血、墨雾与吞噬构成五种战斗方向。</p></div>
+          <div class="doc-card"><div class="doc-icon">🎨</div><h3>2D 表现</h3><p>正交相机与 SpriteRenderer 绘制世界；Unity Canvas 承载标题、HUD、选择和谱系。角色轮廓随进化变化，动作帧保留透明边距。</p></div>
+        </div>
+        <div class="crab-doc-links">
+          <a class="btn btn-outline" href="https://github.com/shengjie2022/everything-is-crab/blob/main/CrabEvolutionUnity/Docs/%E3%80%8A%E8%9F%B9%E5%8C%96%E8%BF%9B%E5%8C%962%E3%80%8B%E6%B8%B8%E6%88%8F%E7%AD%96%E5%88%92%E6%A1%88%20v1.3.md" target="_blank" rel="noopener noreferrer">阅读游戏策划案</a>
+          <a class="btn btn-outline" href="https://github.com/shengjie2022/everything-is-crab/blob/main/CrabEvolutionUnity/Docs/%E3%80%8A%E8%9F%B9%E5%8C%96%E8%BF%9B%E5%8C%962%E3%80%8B%E5%89%8D%E4%B8%89%E5%88%86%E9%92%9F%E5%86%B3%E7%AD%96%E9%97%AD%E7%8E%AF%20v2.2.md" target="_blank" rel="noopener noreferrer">查看前三分钟设计与验收</a>
+          <a class="btn btn-ghost" href="https://github.com/shengjie2022/everything-is-crab/releases/tag/v1.0.5-demo" target="_blank" rel="noopener noreferrer">版本说明</a>
+        </div>
+        <div class="crab-shot-grid crab-shot-grid-small">
+          <figure class="crab-shot"><img src="../assets/crab/canvas-tree-1.0.5.png" alt="四列进化谱系界面" width="1280" height="720" loading="lazy"><figcaption>进化谱系与前置状态</figcaption></figure>
+          <figure class="crab-shot"><img src="../assets/crab/sprite-edge-preview-1.0.4.png" alt="玩家与不同生态区生物的像素角色预览" width="640" height="640" loading="lazy"><figcaption>玩家、敌人与进化外观预览</figcaption></figure>
+        </div>
       </div>
-    </div>
-  </section>
+    </section>
+
+    <section class="game-page-section crab-section-tinted" id="status">
+      <div class="container crab-status-grid">
+        <div>
+          <div class="section-label">Current status</div>
+          <h2>当前验证状态</h2>
+          <p>已完成自动流程检查和关键界面截图检查；尚未完成真人连续试玩、难度曲线和多配置兼容性验证。图像与音频仍是试玩素材，因此 1.0.5 是作品集 Demo，不作为公测版本。</p>
+        </div>
+        <div>
+          <div class="section-label">Earlier prototype</div>
+          <h2>早期浏览器原型</h2>
+          <p>网页原型保留了早期的群系、图鉴与商业化构想，系统范围和操作方式与当前 Unity 版不同。</p>
+          <a href="crab/web-index.html" target="_blank" rel="noopener noreferrer">打开旧版网页原型 →</a>
+          <a href="crab-evolution-design.html">查看早期系统设计 →</a>
+        </div>
+      </div>
+    </section>
+  </main>
 
   <footer class="site-footer">
-    <div class="container">
-      <div class="footer-inner">
-        <div class="footer-left">
-          <div class="footer-logo"><span class="logo-bracket">[</span>盛洁 · 游戏策划<span class="logo-bracket">]</span></div>
-          <p>深圳技术大学 · 计算机科学与技术 · 2025 年本科毕业</p>
-        </div>
-        <div class="footer-links">
-          <a href="mailto:sj200403272021@163.com">sj200403272021@163.com</a>
-          <span class="footer-dot">·</span>
-          <a href="tel:13414470758">13414470758</a>
-          <span class="footer-dot">·</span>
-          <span>深圳</span>
-        </div>
-      </div>
-      <div class="footer-copy"><p>作品集 · 2026</p></div>
-    </div>
+    <div class="container"><div class="footer-inner"><div class="footer-left"><div class="footer-logo">盛洁 · 游戏作品集</div><p>独立策划与开发 · 2026</p></div><div class="footer-links"><a href="../index.html#games">返回全部作品</a><span class="footer-dot">·</span><a href="mailto:sj200403272021@163.com">联系我</a></div></div></div>
   </footer>
+  <script>
+    (() => {
+      const header = document.querySelector('.site-header');
+      const toggle = document.querySelector('.mobile-nav-toggle');
+      const nav = document.getElementById('portfolio-nav');
+      if (!header || !toggle || !nav) return;
 
+      const setMenu = (open) => {
+        header.classList.toggle('nav-open', open);
+        document.body.classList.toggle('nav-locked', open);
+        toggle.setAttribute('aria-expanded', String(open));
+        toggle.setAttribute('aria-label', open ? '关闭导航菜单' : '打开导航菜单');
+      };
+
+      toggle.addEventListener('click', () => setMenu(toggle.getAttribute('aria-expanded') !== 'true'));
+      nav.querySelectorAll('a').forEach((link) => link.addEventListener('click', () => setMenu(false)));
+      document.addEventListener('keydown', (event) => {
+        if (event.key === 'Escape') setMenu(false);
+      });
+      window.matchMedia('(min-width: 769px)').addEventListener('change', (event) => {
+        if (event.matches) setMenu(false);
+      });
+    })();
+  </script>
 </body>
 </html>
