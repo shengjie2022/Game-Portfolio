@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>借来的席位 · Unity 卡牌叙事策略 | 盛洁游戏作品集</title>
+  <meta name="description" content="《借来的席位》Unity 0.4.1 Windows 试玩：八天港务交割、证据占用与不可撤回的公开记录。查看实机画面、策划拆解和试玩包。">
+  <meta property="og:title" content="借来的席位 · 盛洁游戏作品集">
+  <meta property="og:description" content="把人物、凭据和公文放上处理位，在三个期限前决定谁能拿到原账。">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://shengjie2022.github.io/Game-Portfolio/assets/borrowed-seat/port-map.webp">
+  <link rel="stylesheet" href="../styles/editorial.css">
+  <link rel="stylesheet" href="../styles/borrowed-seat.css?v=20261207">
+</head>
+<body>
+  <a class="skip" href="#content">跳到正文</a>
+  <header class="site-header">
+    <div class="nav wrap">
+      <a class="signature" href="../index.html">盛洁 <span>游戏策划作品集</span></a>
+      <nav class="nav-links" aria-label="主导航"><a href="../index.html#games">全部作品</a><a href="#case-study">设计拆解</a><a href="#play">试玩说明</a></nav>
+    </div>
+  </header>
+  <main id="content" class="wrap borrowed-page">
+    <header class="page-top">
+      <p class="breadcrumbs"><a href="../index.html#games">返回作品集</a></p>
+      <span class="eyebrow">Unity 卡牌叙事策略 · Windows 0.4.1</span>
+      <h1>借来的席位</h1>
+      <p class="lede">临时担保席只保留八天。欠薪记录要公开，工友要登船，议会还在等移交决议。你每天只能办两件事，同一个人、同一份证据也只能交给一处。</p>
+      <div class="actions"><a class="button" href="../assets/borrowed-seat/BorrowedSeat-Windows-0.4.1.zip" download>下载 Windows 试玩 · 34 MB</a><a class="button secondary" href="#case-study">看交割决策拆解</a></div>
+      <dl class="facts"><div><dt>单局流程</dt><dd>八天 · 三个期限</dd></div><div><dt>内容范围</dt><dd>六名人物 · 十个主事件</dd></div><div><dt>结果</dt><dd>四种结局 · 三种日程</dd></div></dl>
+    </header>
+
+    <section class="section">
+      <h2>一张席位，两处处理位</h2>
+      <figure class="figure borrowed-main-shot"><img src="../assets/borrowed-seat/port-map.webp" alt="0.4.1 实机画面：港区调度图、三道公文期限、人物手牌和两个当日处理位" width="1440" height="900" fetchpriority="high"><figcaption>0.4.1 实机画面。地点、期限和处理位放在同一张港图上；卡牌占用会影响今天还能办什么。</figcaption></figure>
+      <p>点击港图查看事件，把人物、凭据或公文拖入处理位。结算前可以撤回安排；一旦结算，证据去向和逾期后果会写入后续日程。被其他事件占用的证物可以定位到占用处，截止确认会列出今天即将逾期的事项。</p>
+    </section>
+
+    <section class="section reading" id="case-study">
+      <h2>第三天：把名字涂掉，是否还来得及</h2>
+      <p>这段设计要验证一个问题：玩家能否分清「公开版本遮名」和「具名原账已经流出」？原账可以交给商会作为即时担保，也可以先取回、核验，再安排报馆公开。伊娃送弟弟登船与玛尔塔处理公告还会争用当天的处理位。</p>
+      <div class="table-wrap"><table>
+        <thead><tr><th scope="col">先前行动</th><th scope="col">第三天能做的事</th><th scope="col">留下的后果</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">商会已抄走具名原账</th><td>仍可由玛尔塔制作遮名公告</td><td>公告只改变公开记录；商会手中的具名副本不会消失。</td></tr>
+          <tr><th scope="row">原账尚未流给商会</th><td>安排核验、公开与登船的先后</td><td>能保护姓名，但要承担处理位、人物和期限的占用。</td></tr>
+        </tbody>
+      </table></div>
+      <figure class="figure"><img src="../assets/borrowed-seat/redaction.webp" alt="遮名公开演出：公告上的姓名被墨迹遮去，旁边保留欠薪记录与报馆署名" width="1440" height="900" loading="lazy"><figcaption>遮名公告改变公众看见的版本，不能追回此前流出的抄本。</figcaption></figure>
+      <p>玩家选择后，交割回顾会说明谁取得了哪份记录。提示只解释证据去向，不替玩家撤销已经发生的决定。第七天若工会回执失约，原会所会交给清算方；玩家需要乔叔的渡口回条，才可能改在栈房开会。补救是换一个地点和日程条件，而不是抹去失约。</p>
+    </section>
+
+    <section class="section">
+      <h2>规则如何落到界面</h2>
+      <div class="photo-grid"><figure class="figure"><img src="../assets/borrowed-seat/hearing.webp" alt="交割质询界面，展示两种处理方案以及对应的人物和凭据槽位" width="1440" height="900" loading="lazy"><figcaption>交割质询：先看方案与必需材料，再放置卡牌。</figcaption></figure><figure class="figure"><img src="../assets/borrowed-seat/desk.webp" alt="港区地图与两个处理位的实机界面，显示人物手牌和证物占用提示" width="1440" height="900" loading="lazy"><figcaption>卡牌与港图：同一天的证物不能在两处同时使用。</figcaption></figure></div>
+      <div class="borrowed-spec"><div><strong>可派遣</strong><span>六名人物</span></div><div><strong>可处理</strong><span>十个主事件、两个附加公文操作</span></div><div><strong>可抵达</strong><span>四种结局、三个日程变体</span></div></div>
+    </section>
+
+    <section class="section reading" id="play">
+      <h2>试玩与验证边界</h2>
+      <p>完整解压 Windows 包后运行 <code>BorrowedSeat.exe</code>。点击地点可查看需求；卡牌可拖入处理位，也可先选牌再选槽。布置与每日结算后自动保存，标题页可以继续；开始新一轮会替换当前存档。</p>
+      <p>工程中的 C# 规则检查覆盖四种结局、三种日程、同日证物占用、提前履约、失约后的替代地点和逾期撤席；构建检查了布置到一半的存档恢复。首次接触的玩家能否理解占用、独立完成用时与重玩意愿，目前没有可公开复核的独立试玩数据。</p>
+      <div class="note"><p><strong>版本范围：</strong>本页仅描述当前 0.4.1 试玩。最初五天、四人、六事件的 v0.1 策划稿是早期验证记录，不能作为现行内容规模。</p></div>
+      <div class="actions"><a class="button" href="../assets/borrowed-seat/BorrowedSeat-Windows-0.4.1.zip" download>下载 Windows 试玩 · 34 MB</a><a class="button secondary" href="../index.html#games">返回全部作品</a></div>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="wrap footer-inner"><p>盛洁 · 游戏策划作品集</p><a href="mailto:sj200403272021@163.com">sj200403272021@163.com</a></div></footer>
+</body>
+</html>

@@ -567,6 +567,20 @@ img { max-width: 100%; display: block; }
 }
 #preview-timepawn .preview-label { color: var(--accent-3); }
 
+/* 借来的席位预览图 */
+.game-preview-borrowed {
+  background: linear-gradient(0deg, rgba(9, 24, 28, .7), rgba(9, 24, 28, .08)),
+    url('../assets/borrowed-seat/port-map.webp') center / cover #1c3638;
+}
+.game-preview-borrowed .preview-content {
+  background: rgba(10, 27, 29, .82);
+  border: 1px solid rgba(218, 181, 119, .58);
+  backdrop-filter: blur(5px);
+}
+.game-preview-borrowed .preview-label { color: #f5ddae; }
+.game-preview-borrowed .preview-hint { color: #f4ede0; opacity: 1; }
+.game-preview-borrowed:focus-visible { outline: 3px solid #e5c38d; outline-offset: -4px; }
+
 /* 蟹化进化2预览色 */
 .game-preview-crab {
   background: linear-gradient(0deg, rgba(5, 24, 29, .88), rgba(5, 24, 29, .12)),

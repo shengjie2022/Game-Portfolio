@@ -1,0 +1,18 @@
+:root { --paper: #f5f1e8; --white: #fffcf5; --ink: #253433; --muted: #586963; --line: #d8ccba; --dark: #14292c; --gold: #d7b47b; --accent: #7c4b37; }
+.borrowed-page .page-top { padding-bottom: 36px; }
+.borrowed-page .page-top h1 { color: #243330; }
+.borrowed-page .lede { max-width: 48em; }
+.borrowed-page .eyebrow { letter-spacing: .08em; }
+.borrowed-main-shot img { box-shadow: 0 16px 45px rgba(21, 40, 39, .13); }
+.borrowed-spec { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border-block: 1px solid var(--line); margin-top: 14px; }
+.borrowed-spec div { padding: 16px 18px 15px 0; }
+.borrowed-spec strong { display: block; color: var(--accent); font-size: .82rem; }
+.borrowed-spec span { display: block; font-weight: 650; }
+.borrowed-page .photo-grid .figure img { aspect-ratio: 16 / 10; object-fit: cover; }
+.borrowed-page code { background: #e7ddce; border-radius: 3px; padding: 1px 4px; }
+@media (max-width: 650px) {
+  .borrowed-spec { grid-template-columns: 1fr; }
+  .borrowed-spec div { padding: 11px 0; border-bottom: 1px solid var(--line); }
+  .borrowed-spec div:last-child { border: 0; }
+  .borrowed-page .page-top .actions .button { width: 100%; }
+}
