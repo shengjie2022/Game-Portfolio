@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>崩坏·星穹铁道 分析 & 思考 · 盛洁游戏作品集</title>
+  <title>崩坏·星穹铁道 · 长期游玩观察与策划复盘 · 盛洁游戏作品集</title>
   <link rel="stylesheet" href="styles/main.css">
   <style>
     :root {
@@ -241,7 +241,7 @@
     .stat-card .big-label { font-size: 0.78rem; color: #6b5e9a; margin-top: 4px; }
     .tag-pill { display: inline-block; background: rgba(74,40,160,0.1); color: #4a28a0; border: 1px solid rgba(74,40,160,0.25); border-radius: 12px; padding: 2px 10px; font-size: 0.78rem; font-weight: 500; margin: 0 2px; }
   </style>
-  <meta name="description" content="基于1031天深度体验，拆解《崩坏·星穹铁道》的副游定位设计、回合制战斗与角色塑造，并以丹恒为案例分析"反差感"角色设计的吸引力。">
+  <meta name="description" content="基于个人账号1031天活跃记录，讨论《崩坏·星穹铁道》的回合制节奏、轻负担日常与丹恒的角色表达。">
 </head>
 <body>
 
@@ -263,12 +263,12 @@
     <div class="game-page-hero-bg"></div>
     <div class="game-page-hero-content container">
       <div class="game-page-meta">
-        <span style="background:rgba(255,255,255,0.1);color:rgba(255,255,255,0.85);border:1px solid rgba(255,255,255,0.2);font-size:12px;padding:5px 16px;border-radius:20px;display:inline-block;margin-bottom:4px;font-weight:500;">竞品分析</span>
+        <span style="background:rgba(255,255,255,0.1);color:rgba(255,255,255,0.85);border:1px solid rgba(255,255,255,0.2);font-size:12px;padding:5px 16px;border-radius:20px;display:inline-block;margin-bottom:4px;font-weight:500;">游玩观察</span>
         <span style="background:rgba(74,40,160,0.35);color:#fff;border:1px solid rgba(255,255,255,0.35);font-size:12px;padding:5px 16px;border-radius:20px;display:inline-block;margin-bottom:4px;font-weight:500;">策划思考</span>
       </div>
       <h1 class="game-page-title" style="color:#1a1a3a;">崩坏·星穹铁道</h1>
       <p class="game-page-subtitle" style="color:#4a5568;">
-        副游定位 × 回合制策略 × 角色反差感设计
+        回合制的等待感、轻负担日常与角色表达
       </p>
       <div class="stat-row" style="max-width:400px;margin:20px auto 0;display:flex;gap:12px;justify-content:center;flex-wrap:wrap;">
         <div class="stat-chip" style="background:rgba(255,255,255,0.1);border:1px solid rgba(255,255,255,0.3);border-radius:20px;padding:6px 18px;text-align:center;">
@@ -289,281 +289,38 @@
 
   <!-- Article Body -->
   <article class="article-body" style="max-width:760px;margin:0 auto;padding:2rem 1.5rem 4rem;">
-
-    <!-- Tab Navigation -->
     <div class="tab-nav">
-      <button class="tab-btn active" data-tab="analysis">竞品分析</button>
-      <button class="tab-btn" data-tab="think">策划思考</button>
+      <button class="tab-btn active" data-tab="analysis">游玩观察</button>
+      <button class="tab-btn" data-tab="think">策划复盘</button>
     </div>
 
-    <!-- Analysis Panel -->
     <div id="panel-analysis" class="tab-panel active">
+      <p>我的账号记录了1031天活跃。下面只写长期游玩中反复遇到的几个体验点；“副游”是我对自己时间安排的描述，不是对所有玩家的定位判断。</p>
 
-      <h3>🎯 一、产品定位</h3>
+      <h3>我原先担心的是等，而不是回合制</h3>
+      <p>接触《星铁》前，我以为回合制会把一场战斗拖长。真正玩进去后，我发现自己在意的不是回合这个形式，而是轮到我之前有没有事可判断。战技点、敌方弱点与终结技的使用时机把注意力留在场上；当这些信息清楚时，等待下一次行动也有了内容。</p>
+      <p>普通刷取能自动处理，省下重复操作；遇到需要安排出手次序的战斗，我还是愿意自己接管。自动战斗在我这里解决的是重复，不应替代每一场值得我思考的战斗。两者之间的切换，比一味加快动画更影响我是否觉得疲惫。</p>
 
-      <h4>1.1 双重定位：同IP矩阵下的差异化产品</h4>
-      <p>《崩坏：星穹铁道》（下文简称"星铁"）于 2023 年 4 月 26 日全平台公测（来源：星铁官方公告），是米哈游继《原神》之后推出的第二款全球同步发行的二游产品。它在米哈游 IP 矩阵中的位置很明确：<strong>与原神（开放世界 ARPG）形成品类错位</strong>，不抢同一批玩家的同一段时间。</p>
-      <p>这一定位背后的商业逻辑，可以从米哈游的财务数据中看出端倪。据《光明日报》2023 年 6 月报道，米哈游 2022 年主营业务收入 273.40 亿元，净利润 161.45 亿元——盈利能力已经跻身国内游戏公司前三，仅次于腾讯和网易。在公司已经"不差钱"的前提下，新品的立项逻辑就从"如何快速回本"转向了<strong>"如何扩展用户盘"</strong>。Sensor Tower 2024 年初发布的《2023 年海外手游年度报告》披露：<strong>2023 年米哈游海外收入同比提升 14%，创历史新高，其中《崩坏：星穹铁道》贡献了近 40% 的海外总收入</strong>——这款上线不到一年的产品，已经成为米哈游海外营收的第二增长引擎。</p>
-      <p>这组数字背后，是星铁对"米家"用户池的二次开发：它不与原神抢时间，而是<strong>用回合制 + 轻负担 + 强叙事的组合，承接那些"玩不动原神"或"想再玩一款米家"的用户</strong>。在公测前，伽马数据《2023 年 4 月游戏产业报告》显示星铁全网预约人数超过 3000 万；公测首日登顶包括中国、美国、日本等 113 个国家或地区的 App Store 免费榜——这种规模的预约量，验证了"米家二游矩阵"对用户有真实的吸引力。</p>
+      <h3>轻负担带来的松弛感，也有边界</h3>
+      <p>有些日子我只想把日常做完，关掉游戏；有新剧情或想尝试的队伍时，我又愿意多留一阵。这种弹性让我能把《星铁》放进日常生活，而不必每天用同样的时间追进度。</p>
+      <p>但轻负担不能只靠把流程交给自动。若一段时间里没有让我重新思考队伍或角色的内容，登录也会变成机械动作。对我而言，它的关键不在“每天花得少”，而在短时间里仍能保留一个值得期待的下一步。</p>
 
-      <h4>1.2 "副游"定位的三个落地支点</h4>
-      <div class="stat-highlight">
-        <div class="stat-card">
-          <div class="big-num">10-15<span style="font-size:1rem;">min</span></div>
-          <div class="big-label">⏱️ 每日任务</div>
-        </div>
-        <div class="stat-card">
-          <div class="big-num">0<span style="font-size:1rem;">惩罚</span></div>
-          <div class="big-label">📦 体力溢出</div>
-        </div>
-        <div class="stat-card">
-          <div class="big-num">6<span style="font-size:1rem;">周</span></div>
-          <div class="big-label">🔄 版本周期</div>
-        </div>
-        <div class="stat-card">
-          <div class="big-num">90<span style="font-size:1rem;">抽</span></div>
-          <div class="big-label">🎯 角色保底</div>
-        </div>
-      </div>
-      <ul>
-        <li><strong>时间成本低：</strong>每日任务10-15分钟可清；开拓力（体力）可囤积不溢出；版本主线剧情1-2个晚上可通关</li>
-        <li><strong>进度不焦虑：</strong>不追最新角色也不会被版本甩开；遗器系统可阶段性毕业；"长草期"无负罪感</li>
-        <li><strong>情感驱动付费：</strong>不依赖强度碾压，角色剧情+PV+语音构建"喜欢就抽"的情感闭环</li>
-      </ul>
-      <p>这三个支点共同回答了一个问题：<strong>"为什么玩家愿意同时玩两款米家二游？"</strong>答案在于两款产品在用户时间、心智、付费决策上<strong>彼此正交</strong>——它们不是替代关系，而是互为补充。</p>
+      <h3>丹恒让我记住的是他做了什么</h3>
+      <p>丹恒的冷淡语气和他对列车组的照顾并不完全一致。我喜欢这种不急着替角色解释自己的写法：先让人在相处里看到他的行动，再慢慢理解他为什么保持距离。比起一句“他其实很温柔”，这种留白更愿意让我继续看下去。</p>
+      <div class="quote-block">角色的反差需要在具体关系里成立。只给他贴上“外冷内热”的标签，我不会因此相信他。</div>
+    </div>
 
-      <h4>1.3 回合制选择的战略意义</h4>
-      <p>回合制在国内二游市场被长期低估。但在星铁之前，国产回合制二游的天花板并不低：《阴阳师》在 2017-2019 年间曾多次登顶 App Store 畅销榜，巅峰期月流水突破 10 亿；《FGO》长期占据中国二次元手游流水第二的位置（来源：17173、伽马数据等公开报道）。这说明<strong>回合制不是小众玩法，而是有成熟受众、稳定付费习惯、且与动作类用户高度不重叠的独立赛道</strong>。</p>
-      <div class="compare-grid" style="display:grid; grid-template-columns:repeat(auto-fit, minmax(280px, 1fr)); gap:14px; margin:1.4rem 0;">
-        <div class="compare-card" style="background:linear-gradient(160deg, #ffffff 0%, #f8f6ff 100%); border:1px solid rgba(74,40,160,0.2); border-radius:16px; padding:0; box-shadow:0 4px 16px rgba(74,40,160,0.08); overflow:hidden; transition:transform 0.3s ease, box-shadow 0.3s ease;">
-<div style="height:6px; background:linear-gradient(90deg, #4a28a0, #6b3ed8, #8b5cf6);"></div>
-<div style="padding:18px 20px;">
-          <div class="compare-header" style="font-size:1.05rem; font-weight:700; color:#1a1a3a; padding-bottom:10px; margin-bottom:10px; border-bottom:2px solid rgba(74,40,160,0.15); text-shadow:0 1px 2px rgba(74,40,160,0.08);">⚔️ 动作类（对标原神）</div>
-          <div class="compare-row" style="display:flex; justify-content:space-between; align-items:center; padding:9px 0; border-bottom:1px dashed rgba(74,40,160,0.1); gap:12px;"><span class="ck" style="color:#4a28a0; font-size:0.82rem; font-weight:600; flex-shrink:0;">单局时长</span><span class="cv" style="color:#1a1a3a; font-size:0.88rem; font-weight:700; text-align:left;">3-5 分钟集中操作</span></div>
-          <div class="compare-row" style="display:flex; justify-content:space-between; align-items:center; padding:9px 0; border-bottom:1px dashed rgba(74,40,160,0.1); gap:12px;"><span class="ck" style="color:#4a28a0; font-size:0.82rem; font-weight:600; flex-shrink:0;">注意力</span><span class="cv" style="color:#1a1a3a; font-size:0.88rem; font-weight:700; text-align:left;">必须全神贯注</span></div>
-          <div class="compare-row" style="display:flex; justify-content:space-between; align-items:center; padding:9px 0; border-bottom:1px dashed rgba(74,40,160,0.1); gap:12px;"><span class="ck" style="color:#4a28a0; font-size:0.82rem; font-weight:600; flex-shrink:0;">内容承载</span><span class="cv" style="color:#1a1a3a; font-size:0.88rem; font-weight:700; text-align:left;">操作反馈型</span></div>
-          <div class="compare-row" style="display:flex; justify-content:space-between; align-items:center; padding:9px 0; border-bottom:1px dashed rgba(74,40,160,0.1); gap:12px;"><span class="ck" style="color:#4a28a0; font-size:0.82rem; font-weight:600; flex-shrink:0;">角色差异化</span><span class="cv" style="color:#1a1a3a; font-size:0.88rem; font-weight:700; text-align:left;">易被操作水平掩盖</span></div>
-          <div class="compare-row" style="display:flex; justify-content:space-between; align-items:center; padding:9px 0; border-bottom:1px dashed rgba(74,40,160,0.1); gap:12px;"><span class="ck" style="color:#4a28a0; font-size:0.82rem; font-weight:600; flex-shrink:0;">与原神用户重叠</span><span class="cv" style="color:#1a1a3a; font-size:0.88rem; font-weight:700; text-align:left;">高度重叠（正面对标）</span></div>
-          <div class="compare-row" style="display:flex; justify-content:space-between; align-items:center; padding:9px 0; border-bottom:1px dashed rgba(74,40,160,0.1); gap:12px;"><span class="ck" style="color:#4a28a0; font-size:0.82rem; font-weight:600; flex-shrink:0;">成功案例</span><span class="cv" style="color:#1a1a3a; font-size:0.88rem; font-weight:700; text-align:left;">原神 / 崩坏3</span></div></div>
-        </div>
-        <div class="compare-card highlight" style="background:linear-gradient(160deg, #ede8ff 0%, #d8c8ff 50%, #c4b0ff 100%); border:1px solid rgba(74,40,160,0.4); border-radius:16px; padding:0; box-shadow:0 8px 24px rgba(74,40,160,0.2); overflow:hidden; position:relative;">
-<div style="height:6px; background:linear-gradient(90deg, #4a28a0, #6b3ed8, #ff6b9d, #feca57);"></div>
-<div style="position:absolute; top:10px; right:14px; background:rgba(255,255,255,0.85); color:#4a28a0; font-size:0.7rem; font-weight:700; padding:3px 10px; border-radius:10px; backdrop-filter:blur(4px);">★ 星铁选择</div>
-<div style="padding:18px 20px;">
-          <div class="compare-header" style="font-size:1.05rem; font-weight:700; color:#1a1a3a; padding-bottom:10px; margin-bottom:10px; border-bottom:2px solid rgba(74,40,160,0.15); text-shadow:0 1px 2px rgba(74,40,160,0.08);">🎯 回合制（星铁选择）</div>
-          <div class="compare-row" style="display:flex; justify-content:space-between; align-items:center; padding:9px 0; border-bottom:1px dashed rgba(74,40,160,0.1); gap:12px;"><span class="ck" style="color:#4a28a0; font-size:0.82rem; font-weight:600; flex-shrink:0;">单局时长</span><span class="cv" style="color:#1a1a3a; font-size:0.88rem; font-weight:700; text-align:left;">可中断，5-15 分钟</span></div>
-          <div class="compare-row" style="display:flex; justify-content:space-between; align-items:center; padding:9px 0; border-bottom:1px dashed rgba(74,40,160,0.1); gap:12px;"><span class="ck" style="color:#4a28a0; font-size:0.82rem; font-weight:600; flex-shrink:0;">注意力</span><span class="cv" style="color:#1a1a3a; font-size:0.88rem; font-weight:700; text-align:left;">可碎片化、边看剧边打</span></div>
-          <div class="compare-row" style="display:flex; justify-content:space-between; align-items:center; padding:9px 0; border-bottom:1px dashed rgba(74,40,160,0.1); gap:12px;"><span class="ck" style="color:#4a28a0; font-size:0.82rem; font-weight:600; flex-shrink:0;">内容承载</span><span class="cv" style="color:#1a1a3a; font-size:0.88rem; font-weight:700; text-align:left;">机制设计型（可塞更多变量）</span></div>
-          <div class="compare-row" style="display:flex; justify-content:space-between; align-items:center; padding:9px 0; border-bottom:1px dashed rgba(74,40,160,0.1); gap:12px;"><span class="ck" style="color:#4a28a0; font-size:0.82rem; font-weight:600; flex-shrink:0;">角色差异化</span><span class="cv" style="color:#1a1a3a; font-size:0.88rem; font-weight:700; text-align:left;">机制差异清晰可见</span></div>
-          <div class="compare-row" style="display:flex; justify-content:space-between; align-items:center; padding:9px 0; border-bottom:1px dashed rgba(74,40,160,0.1); gap:12px;"><span class="ck" style="color:#4a28a0; font-size:0.82rem; font-weight:600; flex-shrink:0;">与原神用户重叠</span><span class="cv" style="color:#1a1a3a; font-size:0.88rem; font-weight:700; text-align:left;">几乎不冲突</span></div>
-          <div class="compare-row" style="display:flex; justify-content:space-between; align-items:center; padding:9px 0; border-bottom:1px dashed rgba(74,40,160,0.1); gap:12px;"><span class="ck" style="color:#4a28a0; font-size:0.82rem; font-weight:600; flex-shrink:0;">成功案例</span><span class="cv" style="color:#1a1a3a; font-size:0.88rem; font-weight:700; text-align:left;">阴阳师 / FGO / 炉石传说</span></div></div>
-        </div>
-      </div>
-      <div class="insight-block">
-        <div class="insight-label">核心洞察</div>
-        <p>回合制不是技术妥协，而是<strong>与原神用户群错位</strong>的战略选择——用"机制深度"代替"操作爽感"，避开正面竞争，进入已经被阴阳师、FGO 验证过的成熟付费赛道。</p>
-      </div>
-      <p><strong>本章小结：</strong>星铁的产品定位是一套"反主流选择"的组合拳——主动选择非动作类玩法、主动放弃全时在线、主动弱化强度焦虑。这种"主动放弃"的勇气，本身就是一种产品自信。从后续的营收表现看，这种自信是有数据支撑的：伽马数据估算星铁首月流水超过 12 亿元，Sensor Tower 数据显示 5 月星铁的海外收入激增至 4 月的 3.4 倍，超越《原神》登顶当月出海手游收入榜——这些数字证明，"用户时间复用"而非"用户时间争夺"的策略，在市场上是真实跑得通的。</p>
-
-      <div class="section-divider"></div>
-
-      <h3>🔄 二、核心循环</h3>
-
-      <h4>2.1 主循环：版本驱动的长周期节奏</h4>
-      <div class="mermaid">
-flowchart LR
-    A[📦 版本更新<br/>6周] --> B[⭐ 新角色UP<br/>+ 新剧情]
-    B --> C[💎 抽卡<br/>+ 养成]
-    C --> D[⚔️ 混沌回忆<br/>每15天]
-    D --> E[⏭️ 下一版本]
-    E --> A
-    style A fill:#fff5e6,stroke:#d4a200
-    style B fill:#f3eefe,stroke:#4a28a0
-    style C fill:#ffe6f0,stroke:#c44a8a,stroke-width:2px
-    style D fill:#e8f4ff,stroke:#4a8acc
-    style E fill:#e8f4ff,stroke:#4a8acc
-      </div>
-      <p>这一循环的<strong>核心驱动力并非"日常任务"</strong>，而是"版本节奏"——每6周一个内容爆点。这种节奏天然适合副游定位：平时休息、关键节点集中上线即可。</p>
-
-      <h4>2.2 副本内循环：回合制机制深度</h4>
-      <div class="mermaid">
-flowchart LR
-    A[🎯 配队决策] --> B[⚡ 战技点<br/>管理]
-    B --> C[✨ Buff<br/>叠加]
-    C --> D[💥 角色大招<br/>释放]
-    D --> E[🏆 通关评价]
-    style A fill:#f3eefe,stroke:#4a28a0
-    style B fill:#e8f4ff,stroke:#4a8acc
-    style C fill:#fff5e6,stroke:#d4a200
-    style D fill:#ffe6f0,stroke:#c44a8a,stroke-width:2px
-    style E fill:#e8ffe8,stroke:#3c8a4a
-      </div>
-      <p>每一回合都是一次<strong>资源—时机—角色配合</strong>的小型决策，这种决策密度是动作类游戏无法承载的。星铁用回合制把"决策"从肌肉记忆中解放出来，转化为可被<strong>策略选择</strong>替换的体验，这也是其核心机制乐趣所在。</p>
-
-      <h4>2.3 数值循环的"轻量化"设计</h4>
-      <div class="info-box highlight">
-        <ul>
-          <li><strong>遗器系统：</strong>词条随机但保底机制清晰，主C毕业周期约1-2个版本</li>
-          <li><strong>行迹材料：</strong>固定掉落，无重复劳动感</li>
-          <li><strong>光锥（武器）替代：</strong>四星光锥部分场景可替代五星，降低付费压力</li>
-        </ul>
-      </div>
-      <div class="insight-block">
-        <div class="insight-label">核心洞察</div>
-        <p>星铁把养成循环从原神的"无限刷刷刷"压缩为<strong>可预测、可规划</strong>的进度，让玩家用更少的时间获得"我变强了"的反馈感。</p>
-      </div>
-      <p><strong>本章小结：</strong>星铁的双循环设计——长周期版本节奏驱动"何时上线"，回合制机制密度驱动"上线干什么"——共同支撑了"副游"定位的体验承诺。</p>
-
-      <div class="section-divider"></div>
-
-      <h3>💰 三、商业化设计</h3>
-
-      <h4>3.1 付费结构：情感驱动 + 低门槛</h4>
-      <p>星铁的抽卡体系直接继承了米哈游在原神验证过的"大小保底"机制：角色活动跃迁的保底规则是<strong>90 抽内必出 5 星角色</strong>，且若前 90 抽出的是常驻角色（俗称"歪了"），则下一个 90 抽必定为当期限定 UP 角色——意味着<strong>最坏情况下 180 抽必得想要的限定角色</strong>。基础出金概率为 0.6%，综合概率（含保底）为 1.6%（来源：星铁官方概率说明 + 3DM 等玩家社区实测验证）。</p>
-            <div class="tier-grid" style="display:grid !important; grid-template-columns:repeat(auto-fit, minmax(150px, 1fr)) !important; gap:12px; margin:1.4rem 0;">
-        <div class="tier-card" style="box-sizing:border-box; display:flex; flex-direction:column; align-items:center; background:linear-gradient(165deg, #ffffff 0%, #f5f0ff 100%); border:1px solid rgba(74,40,160,0.22); border-radius:16px; padding:18px 14px; text-align:center; box-shadow:0 4px 14px rgba(74,40,160,0.08);">
-          <div class="tier-price" style="font-size:1.7rem; font-weight:800; background:linear-gradient(135deg, #4a28a0, #6b3ed8); -webkit-background-clip:text; -webkit-text-fill-color:transparent; background-clip:text; line-height:1.1;">30<span style="font-size:0.85rem; color:#6b5e9a; -webkit-text-fill-color:#6b5e9a;">元/月</span></div>
-          <div class="tier-name" style="font-size:0.95rem; font-weight:700; color:#1a1a3a; margin-top:8px;">小月卡</div>
-          <div class="tier-desc" style="font-size:0.78rem; color:#4a5568; line-height:1.5; margin-top:10px;">日常活跃用户的"心理锚定"，性价比最高</div>
-        </div>
-        <div class="tier-card" style="box-sizing:border-box; display:flex; flex-direction:column; align-items:center; background:linear-gradient(165deg, #ffffff 0%, #f5f0ff 100%); border:1px solid rgba(74,40,160,0.22); border-radius:16px; padding:18px 14px; text-align:center; box-shadow:0 4px 14px rgba(74,40,160,0.08);">
-          <div class="tier-price" style="font-size:1.7rem; font-weight:800; background:linear-gradient(135deg, #4a28a0, #6b3ed8); -webkit-background-clip:text; -webkit-text-fill-color:transparent; background-clip:text; line-height:1.1;">128<span style="font-size:0.85rem; color:#6b5e9a; -webkit-text-fill-color:#6b5e9a;">元/版本</span></div>
-          <div class="tier-name" style="font-size:0.95rem; font-weight:700; color:#1a1a3a; margin-top:8px;">大月卡</div>
-          <div class="tier-desc" style="font-size:0.78rem; color:#4a5568; line-height:1.5; margin-top:10px;">中度付费资源包，单次决策</div>
-        </div>
-        <div class="tier-card highlight" style="box-sizing:border-box; display:flex; flex-direction:column; align-items:center; background:linear-gradient(160deg, #f8f0ff 0%, #e0d0ff 50%, #c8b0ff 100%); border:1px solid rgba(74,40,160,0.45); border-radius:16px; padding:18px 14px; text-align:center; box-shadow:0 8px 24px rgba(74,40,160,0.25);">
-          <div class="tier-price" style="font-size:1.7rem; font-weight:800; background:linear-gradient(135deg, #4a28a0, #6b3ed8); -webkit-background-clip:text; -webkit-text-fill-color:transparent; background-clip:text; line-height:1.1;">8折</div>
-          <div class="tier-name" style="font-size:0.95rem; font-weight:700; color:#1a1a3a; margin-top:8px;">始发跃迁</div>
-          <div class="tier-desc" style="font-size:0.78rem; color:#4a5568; line-height:1.5; margin-top:10px;">50抽保底5星，新人最低决策成本</div>
-        </div>
-        <div class="tier-card" style="box-sizing:border-box; display:flex; flex-direction:column; align-items:center; background:linear-gradient(165deg, #ffffff 0%, #f5f0ff 100%); border:1px solid rgba(74,40,160,0.22); border-radius:16px; padding:18px 14px; text-align:center; box-shadow:0 4px 14px rgba(74,40,160,0.08);">
-          <div class="tier-price" style="font-size:1.7rem; font-weight:800; background:linear-gradient(135deg, #4a28a0, #6b3ed8); -webkit-background-clip:text; -webkit-text-fill-color:transparent; background-clip:text; line-height:1.1;">90<span style="font-size:0.85rem; color:#6b5e9a; -webkit-text-fill-color:#6b5e9a;">抽保底</span></div>
-          <div class="tier-name" style="font-size:0.95rem; font-weight:700; color:#1a1a3a; margin-top:8px;">角色UP池</div>
-          <div class="tier-desc" style="font-size:0.78rem; color:#4a5568; line-height:1.5; margin-top:10px;">180抽大保底（基础0.6%）</div>
-        </div>
-        <div class="tier-card" style="box-sizing:border-box; display:flex; flex-direction:column; align-items:center; background:linear-gradient(165deg, #ffffff 0%, #f5f0ff 100%); border:1px solid rgba(74,40,160,0.22); border-radius:16px; padding:18px 14px; text-align:center; box-shadow:0 4px 14px rgba(74,40,160,0.08);">
-          <div class="tier-price" style="font-size:1.7rem; font-weight:800; background:linear-gradient(135deg, #4a28a0, #6b3ed8); -webkit-background-clip:text; -webkit-text-fill-color:transparent; background-clip:text; line-height:1.1;">80<span style="font-size:0.85rem; color:#6b5e9a; -webkit-text-fill-color:#6b5e9a;">抽保底</span></div>
-          <div class="tier-name" style="font-size:0.95rem; font-weight:700; color:#1a1a3a; margin-top:8px;">光锥UP池</div>
-          <div class="tier-desc" style="font-size:0.78rem; color:#4a5568; line-height:1.5; margin-top:10px;">角色配套，比原神少10抽</div>
-        </div>
-        <div class="tier-card" style="box-sizing:border-box; display:flex; flex-direction:column; align-items:center; background:linear-gradient(165deg, #ffffff 0%, #f5f0ff 100%); border:1px solid rgba(74,40,160,0.22); border-radius:16px; padding:18px 14px; text-align:center; box-shadow:0 4px 14px rgba(74,40,160,0.08);">
-          <div class="tier-price" style="font-size:1.7rem; font-weight:800; background:linear-gradient(135deg, #4a28a0, #6b3ed8); -webkit-background-clip:text; -webkit-text-fill-color:transparent; background-clip:text; line-height:1.1;">300<span style="font-size:0.85rem; color:#6b5e9a; -webkit-text-fill-color:#6b5e9a;">抽自选</span></div>
-          <div class="tier-name" style="font-size:0.95rem; font-weight:700; color:#1a1a3a; margin-top:8px;">群星跃迁</div>
-          <div class="tier-desc" style="font-size:0.78rem; color:#4a5568; line-height:1.5; margin-top:10px;">90抽保底+300抽自选五星</div>
-        </div>
-        <div class="tier-card" style="box-sizing:border-box; display:flex; flex-direction:column; align-items:center; background:linear-gradient(165deg, #ffffff 0%, #f5f0ff 100%); border:1px solid rgba(74,40,160,0.22); border-radius:16px; padding:18px 14px; text-align:center; box-shadow:0 4px 14px rgba(74,40,160,0.08);">
-          <div class="tier-price" style="font-size:1.7rem; font-weight:800; background:linear-gradient(135deg, #4a28a0, #6b3ed8); -webkit-background-clip:text; -webkit-text-fill-color:transparent; background-clip:text; line-height:1.1;">战令</div>
-          <div class="tier-name" style="font-size:0.95rem; font-weight:700; color:#1a1a3a; margin-top:8px;">无名勋礼</div>
-          <div class="tier-desc" style="font-size:0.78rem; color:#4a5568; line-height:1.5; margin-top:10px;">长期留存激励</div>
-        </div>
-      </div>
-      </div>
-
-      <h4>3.2 "混沌回忆"作为商业化杠杆</h4>
-      <p>与原神的"深境螺旋"类似，星铁的"混沌回忆"是周期性商业化触点，但其设计更克制：</p>
-      <div class="info-box warning">
-        <ul>
-          <li><strong>环境BUFF → 暗示当期UP：</strong>每期配置"特定属性伤害加成"角色，无声引导抽取</li>
-          <li><strong>满星压力 → 强度焦虑：</strong>驱动追求命座/光锥专精</li>
-          <li><strong>免费星琼投放 → "差一点就能抽到"：</strong>制造"再努努力就够到了"的心理</li>
-        </ul>
-      </div>
-      <p>但与原神不同，星铁的混沌回忆<strong>通关奖励更分散</strong>，每期"少给一点但每期都给"，降低了"这期没满星就亏大了"的焦虑。这种"分散奖励"的设计思路，是商业化与用户友好度的平衡点。</p>
-      <p>杠杆的实际效果，可以从 Sensor Tower 的公开数据中验证：星铁公测首月（2023 年 4 月）的海外收入还落后于原神，但<strong>5 月 17 日景元卡池上线当天，日流水达到公测以来的第二个峰值</strong>，当月海外收入激增至 4 月的 3.4 倍（来源：Sensor Tower，2023 年 5 月中国手游出海收入榜）。这说明"角色 UP 池 + 周期副本 + 环境 BUFF"这套组合拳，在商业上是真实跑得通的——尤其是<strong>日本和美国分别贡献了 5 月海外收入的 38% 和 21%</strong>，这两个市场的用户对"角色+剧情+版本节奏"组合的接受度，验证了"情感驱动"付费的跨文化普适性。</p>
-
-      <h4>3.3 礼包矩阵的克制</h4>
-      <p>星铁的限时礼包明显<strong>少于原神</strong>，且不强调"性价比碾压"。这种克制并非"不想赚"——而是基于一个判断：副游用户对<strong>频繁弹窗礼包</strong>的容忍度更低。他们要的是"清静地玩"，而不是"被反复提醒该花钱了"。</p>
-      <p><strong>本章小结：</strong>星铁的商业化底层逻辑是<strong>"把决策权还给玩家"</strong>——月卡/战令给低门槛，角色池给情感出口，混沌回忆给轻度强度焦虑。每一层都让用户"主动选"，而非"被推着买"。</p>
-
-      <div class="section-divider"></div>
-
-      <h3>💡 四、可迁移洞察</h3>
-
-            <h4>4.1 给米哈游内部其他产品的建议</h4>
-      <div class="insight-card-grid" style="display:grid !important; grid-template-columns:repeat(auto-fit, minmax(280px, 1fr)) !important; gap:14px; margin:1.4rem 0;">
-        <div class="insight-card" style="background:linear-gradient(160deg, #ffffff 0%, #f8f0ff 100%); border:1px solid rgba(74,40,160,0.25); border-left:5px solid #4a28a0; border-radius:0 14px 14px 0; padding:18px 20px; box-shadow:0 4px 14px rgba(74,40,160,0.1);">
-          <div class="ic-num" style="font-family:Consolas,monospace; font-size:0.8rem; font-weight:800; color:#4a28a0; letter-spacing:0.08em;">01</div>
-          <div class="ic-title" style="font-size:1.1rem; font-weight:700; color:#1a1a3a; margin:4px 0 8px;">"副游"明确定位</div>
-          <div class="ic-scene" style="font-size:0.8rem; color:#fff; background:linear-gradient(90deg, #4a28a0, #6b3ed8); padding:4px 12px; border-radius:12px; display:inline-block; margin-bottom:8px; font-weight:500;">迁移场景：《绝区零》 vs 《原神》</div>
-          <div class="ic-advice" style="font-size:0.88rem; color:#3a3a3a; line-height:1.6; margin-bottom:10px; padding-left:10px; border-left:2px solid rgba(74,40,160,0.2);">用"操作感"差异化，用"每日10分钟"做承诺</div>
-          <div class="ic-data" style="font-size:0.78rem; color:#4a28a0; background:rgba(74,40,160,0.08); padding:4px 10px; border-radius:6px; display:inline-block; font-weight:600;">📊 公测前 3000 万预约</div>
-        </div>
-        <div class="insight-card" style="background:linear-gradient(160deg, #ffffff 0%, #f8f0ff 100%); border:1px solid rgba(74,40,160,0.25); border-left:5px solid #4a28a0; border-radius:0 14px 14px 0; padding:18px 20px; box-shadow:0 4px 14px rgba(74,40,160,0.1);">
-          <div class="ic-num" style="font-family:Consolas,monospace; font-size:0.8rem; font-weight:800; color:#4a28a0; letter-spacing:0.08em;">02</div>
-          <div class="ic-title" style="font-size:1.1rem; font-weight:700; color:#1a1a3a; margin:4px 0 8px;">回合制机制深度</div>
-          <div class="ic-scene" style="font-size:0.8rem; color:#fff; background:linear-gradient(90deg, #4a28a0, #6b3ed8); padding:4px 12px; border-radius:12px; display:inline-block; margin-bottom:8px; font-weight:500;">迁移场景：回合制 MMO / 卡牌新品</div>
-          <div class="ic-advice" style="font-size:0.88rem; color:#3a3a3a; line-height:1.6; margin-bottom:10px; padding-left:10px; border-left:2px solid rgba(74,40,160,0.2);">每回合设置可观察决策点，避免"无脑点点点"</div>
-          <div class="ic-data" style="font-size:0.78rem; color:#4a28a0; background:rgba(74,40,160,0.08); padding:4px 10px; border-radius:6px; display:inline-block; font-weight:600;">📊 阴阳师/FGO 月流水破 10 亿</div>
-        </div>
-        <div class="insight-card" style="background:linear-gradient(160deg, #ffffff 0%, #f8f0ff 100%); border:1px solid rgba(74,40,160,0.25); border-left:5px solid #4a28a0; border-radius:0 14px 14px 0; padding:18px 20px; box-shadow:0 4px 14px rgba(74,40,160,0.1);">
-          <div class="ic-num" style="font-family:Consolas,monospace; font-size:0.8rem; font-weight:800; color:#4a28a0; letter-spacing:0.08em;">03</div>
-          <div class="ic-title" style="font-size:1.1rem; font-weight:700; color:#1a1a3a; margin:4px 0 8px;">剧情驱动角色价值</div>
-          <div class="ic-scene" style="font-size:0.8rem; color:#fff; background:linear-gradient(90deg, #4a28a0, #6b3ed8); padding:4px 12px; border-radius:12px; display:inline-block; margin-bottom:8px; font-weight:500;">迁移场景：任何抽卡二游</div>
-          <div class="ic-advice" style="font-size:0.88rem; color:#3a3a3a; line-height:1.6; margin-bottom:10px; padding-left:10px; border-left:2px solid rgba(74,40,160,0.2);">角色PV+传说任务前置，让"喜欢"先于"强不强"</div>
-          <div class="ic-data" style="font-size:0.78rem; color:#4a28a0; background:rgba(74,40,160,0.08); padding:4px 10px; border-radius:6px; display:inline-block; font-weight:600;">📊 景元卡池带动 5 月海外收入翻 3.4 倍</div>
-        </div>
-        <div class="insight-card" style="background:linear-gradient(160deg, #ffffff 0%, #f8f0ff 100%); border:1px solid rgba(74,40,160,0.25); border-left:5px solid #4a28a0; border-radius:0 14px 14px 0; padding:18px 20px; box-shadow:0 4px 14px rgba(74,40,160,0.1);">
-          <div class="ic-num" style="font-family:Consolas,monospace; font-size:0.8rem; font-weight:800; color:#4a28a0; letter-spacing:0.08em;">04</div>
-          <div class="ic-title" style="font-size:1.1rem; font-weight:700; color:#1a1a3a; margin:4px 0 8px;">混沌回忆分散奖励</div>
-          <div class="ic-scene" style="font-size:0.8rem; color:#fff; background:linear-gradient(90deg, #4a28a0, #6b3ed8); padding:4px 12px; border-radius:12px; display:inline-block; margin-bottom:8px; font-weight:500;">迁移场景：周期性副本类玩法</div>
-          <div class="ic-advice" style="font-size:0.88rem; color:#3a3a3a; line-height:1.6; margin-bottom:10px; padding-left:10px; border-left:2px solid rgba(74,40,160,0.2);">降低单期奖励密度，提高"持续参与"意愿</div>
-          <div class="ic-data" style="font-size:0.78rem; color:#4a28a0; background:rgba(74,40,160,0.08); padding:4px 10px; border-radius:6px; display:inline-block; font-weight:600;">📊 上线 3 个月累计 5 亿美元</div>
-        </div>
-      </div>
-<h4>4.2 对独立游戏/中小厂的启发</h4>
-      <div class="insight-block">
-        <div class="insight-label">方法论洞察 · 副游思维</div>
-        <p>不要试图和头部产品正面竞争——找一个"用户时间不冲突"的细分位置，用差异化承诺锁定特定用户群。星铁的成功证明：<strong>错位比同位更容易建立用户心智。</strong></p>
-      </div>
-      <div class="insight-block">
-        <div class="insight-label">方法论洞察 · 机制代替操作</div>
-        <p>不是所有品类都需要"手速"。回合制、策略卡牌、解谜类可以让"思考型玩家"成为付费主力——这批用户更稳定、更长情，且不易被新出的动作类竞品带走。</p>
-      </div>
-      <div class="insight-block">
-        <div class="insight-label">方法论洞察 · 商业化克制</div>
-        <p>弹窗礼包越多，短期流水越高，但长期留存越差。给用户"清静地玩"的体验，反而能建立更深的情感连接和更稳定的长期付费意愿。<strong>商业化克制不是不赚，而是赚得更久。</strong></p>
-      </div>
-
-    </div><!-- end analysis panel -->
-
-    <!-- Think Panel -->
     <div id="panel-think" class="tab-panel">
-
       <div class="think-section">
-        <h3>角色设计观察：丹恒的"冷外壳暖内核"</h3>
-        <p>丹恒是我在星铁中最有感触的角色。他的外在设定是冷的：前龙尊遗孤、背负前世罪孽、不苟言笑、说话永远像在下定论。但他对主角团的态度——尤其与三月七、丹枢的互动中——呈现出一种"嘴上不饶人但其实都在照顾"的反差，像极了一个嘴硬的"男妈妈"。</p>
-        <div class="quote-block">
-          轻轻冷冷的外壳底下，是那种"我知道你是个麻烦，但我还是管你"的态度。这种反差比直接给一个温柔型角色要打动人的多。
-        </div>
-        <p>更难的是，丹恒的多形态延展同样立得住：饮月君与腾荒是完全不同的玩法体验，但都同源于同一个角色的内在厚度。<strong>这说明一个真正丰满的角色，应该能撑得起多形态的衍生设计。</strong></p>
-        <div class="highlight-text">
-          <strong>策划视角：</strong>反差感角色最难设计的在于"度"——太冷会让人觉得冷漠，太暖又破坏人设。丹恒的处理方式是：他的照顾永远通过第三方体现（行动、台词暗示），而非直接说出口。这种"不说但做了"的设计比直接表达更有效。
-        </div>
+        <h3>把需要判断的时刻留给玩家</h3>
+        <p>我在做《借来的席位》时也遇到类似问题：每天重复整理信息可以简化，但取证、公告和登船争用处理位的那一刻必须由玩家决定。减少操作量是为了让关键选择更清楚，不能把关键选择一起拿掉。</p>
       </div>
-
       <div class="think-section">
-        <h3>设计原则：副游思维的产品哲学</h3>
-        <p>深度体验星铁后，我意识到一件事：<strong>副游不只是一个营销词，它是一种产品哲学。</strong>这种哲学可以拆解为四条可迁移的设计原则：</p>
-        <ul>
-          <li><strong>尊重用户时间：</strong>内容可以深度，但消费时长要可控。既支持碎片时间体验，也保留整块时间沉浸的空间——二者在产品结构上需要并存</li>
-          <li><strong>不让付费等于"不落后"：</strong>星铁混沌回忆满星难度不高，不抽当期角色也能通关。这意味着大部分玩家的付费都是因为"想要"而非"不得不"——这是健康付费心智的关键</li>
-          <li><strong>文案是角色的一部分：</strong>一个角色说话的方式，就是这个角色的灵魂。星铁的文案团队深谙此道，让"文风"本身成为角色识别的标签</li>
-          <li><strong>多形态角色延长IP生命：</strong>饮月、腾荒……同一个角色、不同的视觉语言与玩法体验，但内核统一。这是IP衍生设计的高效路径</li>
-        </ul>
+        <h3>写人物时少替他下结论</h3>
+        <p>丹恒让我想起一个简单的写法：人物的立场先由行动、回避和代价表现，再交给对白补足。在自己的叙事原型里，如果一个人声称要保护别人，我会检查他有没有为此付出可见的成本；否则这句话只是设定说明。</p>
       </div>
-
-      <div class="think-section">
-        <h3>机制体验：回合制如何摆脱"拖沓感"</h3>
-        <p>接触星铁前，我对回合制持有偏见——认为它的等待感会拖慢节奏。但星铁用三个细节打破了这个偏见：</p>
-        <p>第一，<strong>动画节奏克制</strong>——基础攻击与战技动画足够快，不会出现"看了三秒待机才出伤害"的拖沓感；第二，<strong>终结技特写</strong>——终结技触发时给到镜头与画面重点，把高潮感做出来；第三，<strong>清晰反馈</strong>——伤害数字、buff/debuff 状态、战技点剩余数都摆在屏幕上，让玩家始终清楚"局势如何"。</p>
-        <p>这三点合力证明：回合制也可以有"爽感"，只是爽的路径与动作游戏不同。</p>
-        <div class="highlight-text">
-          <strong>策划视角：</strong>回合制游戏最大的敌人不是"不够刺激"，而是"等待感"。星铁通过加快动画、简化操作、清晰反馈，把等待感压到最低。这是值得任何回合制/卡牌类项目借鉴的优化思路。
-        </div>
-      </div>
-
-    </div><!-- end think panel -->
-
+      <div class="highlight-text"><strong>观察边界：</strong>这是个人对节奏和角色的体验记录。我没有足够的用户数据证明“轻负担”能带来更高留存，也不会从营收曲线反推玩家为什么留下。</div>
+    </div>
   </article>
 
   <footer class="site-footer">
